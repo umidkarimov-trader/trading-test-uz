@@ -1,0 +1,1407 @@
+{
+  "project": "Trading Test UZ",
+  "version": 1,
+  "total_questions": 100,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Forex bozorida EURUSD juftligidagi EUR nimani anglatadi?",
+      "options": [
+        "Kotirovka valyutasi",
+        "Asosiy valyuta",
+        "Hisob valyutasi",
+        "Broker valyutasi"
+      ],
+      "answer": 1,
+      "explanation": "EURUSD juftligida EUR asosiy, USD esa kotirovka valyutasidir."
+    },
+    {
+      "id": 2,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Bid narxi nimani bildiradi?",
+      "options": [
+        "Sotib olish mumkin bo‘lgan narxni",
+        "Sotish mumkin bo‘lgan narxni",
+        "Kunlik yopilish narxini",
+        "Eng yuqori narxni"
+      ],
+      "answer": 1,
+      "explanation": "Bid — treyder aktivni sotishi mumkin bo‘lgan narx; broker kotirovkasida u odatda xarid tomoni narxidir."
+    },
+    {
+      "id": 3,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Ask narxi nimani bildiradi?",
+      "options": [
+        "Treyder sotib olishi mumkin bo‘lgan narxni",
+        "Treyder sotishi mumkin bo‘lgan narxni",
+        "Kechagi yopilish narxini",
+        "Stop Loss narxini"
+      ],
+      "answer": 0,
+      "explanation": "Ask — treyder aktivni sotib olishi mumkin bo‘lgan narx."
+    },
+    {
+      "id": 4,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Spread nima?",
+      "options": [
+        "Eng katta lot",
+        "Bid va Ask orasidagi farq",
+        "Kunlik diapazon",
+        "Komissiya turi"
+      ],
+      "answer": 1,
+      "explanation": "Spread — Bid va Ask narxlari orasidagi farq; savdo xarajatlaridan biridir."
+    },
+    {
+      "id": 5,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Pip atamasi nimani anglatadi?",
+      "options": [
+        "Narx o‘zgarishining standart birligini",
+        "Hisobdagi pulni",
+        "Broker komissiyasini",
+        "Savdo sessiyasini"
+      ],
+      "answer": 0,
+      "explanation": "Pip valyuta juftligidagi narx o‘zgarishini o‘lchash uchun ishlatiladigan birlik; ayrim instrumentlarda tick ishlatiladi."
+    },
+    {
+      "id": 6,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Leverage (kredit yelkasi) nima?",
+      "options": [
+        "Savdo vaqtini uzaytirish",
+        "Kichik kapital bilan kattaroq nominal pozitsiyani boshqarish imkoniyati",
+        "Foydani kafolatlash",
+        "Spreadni yo‘qotish"
+      ],
+      "answer": 1,
+      "explanation": "Leverage pozitsiya hajmini kapitalga nisbatan kattalashtiradi, shu bilan zarar xavfini ham oshiradi."
+    },
+    {
+      "id": 7,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Margin nima?",
+      "options": [
+        "Pozitsiyani ochiq ushlab turish uchun talab qilinadigan garov mablag‘i",
+        "Broker foydasi",
+        "Kunlik zarar limiti",
+        "Narxlar farqi"
+      ],
+      "answer": 0,
+      "explanation": "Margin — leverage bilan savdo qilishda pozitsiya uchun ajratiladigan garov mablag‘i."
+    },
+    {
+      "id": 8,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Market order qanday bajariladi?",
+      "options": [
+        "Faqat belgilangan kelajak narxida",
+        "Mavjud eng yaxshi narxlarda imkon qadar tez",
+        "Faqat bozor yopilganda",
+        "Faqat Stop Loss bilan"
+      ],
+      "answer": 1,
+      "explanation": "Market order joriy mavjud likvidlik bo‘yicha bajariladi; yakuniy narx sirpanishi mumkin."
+    },
+    {
+      "id": 9,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Limit orderning asosiy xususiyati qaysi?",
+      "options": [
+        "Har qanday narxda darhol bajariladi",
+        "Belgilangan narx yoki undan yaxshiroq narxda bajarilishni ko‘zlaydi",
+        "Faqat zarar yopadi",
+        "Faqat yangilikda ishlaydi"
+      ],
+      "answer": 1,
+      "explanation": "Limit order belgilangan narx yoki yaxshiroq narxni kutadi; bajarilishi kafolatlanmaydi."
+    },
+    {
+      "id": 10,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Stop Loss nima uchun ishlatiladi?",
+      "options": [
+        "Foydani kafolatlash uchun",
+        "Oldindan belgilangan zarar chegarasida pozitsiyani yopishga urinish uchun",
+        "Spreadni kamaytirish uchun",
+        "Leverage oshirish uchun"
+      ],
+      "answer": 1,
+      "explanation": "Stop Loss zarar xavfini cheklashga yordam beradi, ammo gap yoki slippage sabab aniq narxda bajarilishi kafolatlanmaydi."
+    },
+    {
+      "id": 11,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Take Profit vazifasi nima?",
+      "options": [
+        "Maqsadli foyda darajasida pozitsiyani yopish",
+        "Hisobni to‘ldirish",
+        "Marginni oshirish",
+        "Trendni aniqlash"
+      ],
+      "answer": 0,
+      "explanation": "Take Profit oldindan belgilangan foyda darajasiga yetganda pozitsiyani yopishga mo‘ljallangan."
+    },
+    {
+      "id": 12,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Spot savdo nimani anglatadi?",
+      "options": [
+        "Aktivni joriy bozor shartlarida sotib olish yoki sotish",
+        "Faqat fyuchers savdosi",
+        "Faqat demo hisob",
+        "Faqat leverage bilan savdo"
+      ],
+      "answer": 0,
+      "explanation": "Spot savdoda aktivning o‘zi yoki unga egalik huquqi mahsulot shartlariga muvofiq almashadi."
+    },
+    {
+      "id": 13,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "CFD instrumenti nimaga asoslanadi?",
+      "options": [
+        "Aktivni albatta jismonan yetkazib berishga",
+        "Asosiy aktiv narxi o‘zgarishidagi farq bo‘yicha hisob-kitobga",
+        "Faqat dividend olishga",
+        "Faqat obligatsiya sotib olishga"
+      ],
+      "answer": 1,
+      "explanation": "CFD odatda asosiy aktivni egallamasdan narx farqi bo‘yicha hisob-kitob qilish shartnomasidir."
+    },
+    {
+      "id": 14,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Likvidlik yuqori bo‘lsa, odatda nima kuzatiladi?",
+      "options": [
+        "Har doim narx ko‘tariladi",
+        "Savdoni nisbatan oson bajarish va torroq spread ehtimoli oshadi",
+        "Zarar bo‘lmaydi",
+        "Volatilnost yo‘qoladi"
+      ],
+      "answer": 1,
+      "explanation": "Yuqori likvidlik ko‘pincha buyurtmalarni bajarishni osonlashtiradi, lekin narx harakatini kafolatlamaydi."
+    },
+    {
+      "id": 15,
+      "category": "Trading asoslari",
+      "level": "Beginner",
+      "question": "Volatilnost nimani ifodalaydi?",
+      "options": [
+        "Narx o‘zgarishining tezligi va kattaligini",
+        "Broker litsenziyasini",
+        "Hisob valyutasini",
+        "Faqat savdo hajmini"
+      ],
+      "answer": 0,
+      "explanation": "Volatilnost aktiv narxining ma'lum davrdagi tebranish darajasini ifodalaydi."
+    },
+    {
+      "id": 16,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Higher High va Higher Low ketma-ketligi nimani ko‘rsatadi?",
+      "options": [
+        "Pasayuvchi struktura",
+        "Ko‘tariluvchi bozor strukturasi",
+        "Yonlama bozorni aniq tasdiqlaydi",
+        "Likvidlik yo‘qligini"
+      ],
+      "answer": 1,
+      "explanation": "Yuqoriroq maksimum va minimumlar odatda ko‘tariluvchi strukturani ko‘rsatadi."
+    },
+    {
+      "id": 17,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Lower High va Lower Low ketma-ketligi nimani ko‘rsatadi?",
+      "options": [
+        "Ko‘tariluvchi struktura",
+        "Pasayuvchi bozor strukturasi",
+        "Trend yo‘qligini aniq",
+        "Faqat konsolidatsiyani"
+      ],
+      "answer": 1,
+      "explanation": "Pastroq maksimum va minimumlar pasayuvchi strukturaga xos."
+    },
+    {
+      "id": 18,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Support darajasi nima?",
+      "options": [
+        "Narx ko‘tarilishini kafolatlaydigan chiziq",
+        "Talab paydo bo‘lishi mumkin bo‘lgan hudud",
+        "Faqat indikator signali",
+        "Har doim aniq bitta narx"
+      ],
+      "answer": 1,
+      "explanation": "Support — xaridorlar faollashishi mumkin bo‘lgan hudud; u buzilmasligi kafolatlanmaydi."
+    },
+    {
+      "id": 19,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Resistance darajasi nima?",
+      "options": [
+        "Taklif kuchayishi mumkin bo‘lgan hudud",
+        "Narx hech qachon o‘tmaydigan chiziq",
+        "Faqat Stop Loss",
+        "Savdo hajmi"
+      ],
+      "answer": 0,
+      "explanation": "Resistance — sotuvchilar faollashishi mumkin bo‘lgan hudud, ammo narx uni yorib o‘tishi mumkin."
+    },
+    {
+      "id": 20,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Trendline chizishda qaysi tamoyil muhim?",
+      "options": [
+        "Istalgan nuqtalarni ulash",
+        "Narxning muhim swing nuqtalarini mantiqan bog‘lash",
+        "Faqat sham tanalarini ishlatish",
+        "Faqat M1 grafikdan foydalanish"
+      ],
+      "answer": 1,
+      "explanation": "Trendline muhim swing nuqtalariga tayanishi va narx harakatini sun'iy moslashtirmasligi kerak."
+    },
+    {
+      "id": 21,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Moving Average asosan nimaga yordam beradi?",
+      "options": [
+        "Kelajak narxini aniq aytishga",
+        "Narx yo‘nalishini silliqlab ko‘rishga",
+        "Yangiliklarni oldindan bilishga",
+        "Spreadni hisoblashga"
+      ],
+      "answer": 1,
+      "explanation": "Moving Average tarixiy narxlarni silliqlaydi; u kechikuvchi indikator bo‘lib, kelajakni kafolatlamaydi."
+    },
+    {
+      "id": 22,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "RSI odatda qaysi diapazonda o‘lchanadi?",
+      "options": [
+        "0–10",
+        "0–100",
+        "-100 dan +100 gacha",
+        "1–1000"
+      ],
+      "answer": 1,
+      "explanation": "RSI odatda 0 dan 100 gacha bo‘lgan shkalada ko‘rsatiladi."
+    },
+    {
+      "id": 23,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "RSI 70 dan yuqori bo‘lishi nimani anglatishi mumkin?",
+      "options": [
+        "Aktiv albatta tushadi",
+        "Kuchli xarid momentumini yoki overbought holatini",
+        "Trend yo‘qligini",
+        "Savdo yopilganini"
+      ],
+      "answer": 1,
+      "explanation": "70 dan yuqori RSI ko‘pincha overbought deb talqin qilinadi, ammo bu avtomatik sell signali emas."
+    },
+    {
+      "id": 24,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Shamdonning tanasi nimani ko‘rsatadi?",
+      "options": [
+        "Ochilish va yopilish narxlari orasidagi farqni",
+        "Faqat kunlik maksimumni",
+        "Spreadni",
+        "Savdo komissiyasini"
+      ],
+      "answer": 0,
+      "explanation": "Sham tanasi ochilish va yopilish narxlari orasidagi diapazonni ko‘rsatadi."
+    },
+    {
+      "id": 25,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Shamdonning uzun yuqori soyasi nimani anglatishi mumkin?",
+      "options": [
+        "Yuqori narxlardan rad etilish yoki sotuv bosimini",
+        "Har doim bullish signalni",
+        "Spread nol ekanini",
+        "Trend doim davom etishini"
+      ],
+      "answer": 0,
+      "explanation": "Uzun yuqori soya yuqorida narx rad etilganini ko‘rsatishi mumkin; kontekst muhim."
+    },
+    {
+      "id": 26,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Doji shamdonining asosiy belgisi qaysi?",
+      "options": [
+        "Ochilish va yopilish narxlari bir-biriga yaqin",
+        "Faqat katta yashil tana",
+        "Faqat uzun pastki soya",
+        "Narx o‘zgarmagan kun"
+      ],
+      "answer": 0,
+      "explanation": "Doji'da ochilish va yopilish narxlari yaqin bo‘ladi, bu ikkilanishni ifodalashi mumkin."
+    },
+    {
+      "id": 27,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Breakout nima?",
+      "options": [
+        "Narx muhim daraja yoki diapazondan chiqishi",
+        "Narxning har doim qaytishi",
+        "Faqat spread kengayishi",
+        "Pozitsiya hajmini kamaytirish"
+      ],
+      "answer": 0,
+      "explanation": "Breakout — narx muhim hududdan tashqariga chiqishi; haqiqiyligini tasdiqlash uchun kontekst va davomiylik kerak."
+    },
+    {
+      "id": 28,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "False breakout qanday holat?",
+      "options": [
+        "Darajadan chiqib, tezda yana uning ichiga qaytish",
+        "Trendning sekinlashishi",
+        "Narxning yangi maksimum qilishi",
+        "Faqat katta hajm"
+      ],
+      "answer": 0,
+      "explanation": "False breakoutda narx darajadan chiqadi, lekin harakatni davom ettira olmay, qaytishi mumkin."
+    },
+    {
+      "id": 29,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Market structure break nimani bildiradi?",
+      "options": [
+        "Muhim swing darajasining buzilishini",
+        "Broker serveri uzilishini",
+        "Savdo sessiyasi tugashini",
+        "Spread o‘zgarishini"
+      ],
+      "answer": 0,
+      "explanation": "Struktura buzilishi oldingi swing darajasining olinishi bilan belgilanadi; talqin timeframe va kontekstga bog‘liq."
+    },
+    {
+      "id": 30,
+      "category": "Texnik tahlil",
+      "level": "Beginner",
+      "question": "Consolidation nima?",
+      "options": [
+        "Narxning ma'lum diapazonda yonlama harakati",
+        "Faqat kuchli trend",
+        "Broker komissiyasi",
+        "Yangilik e'loni"
+      ],
+      "answer": 0,
+      "explanation": "Consolidation — xaridor va sotuvchilar muvozanatlashgan diapazonli harakat."
+    },
+    {
+      "id": 31,
+      "category": "Texnik tahlil",
+      "level": "Intermediate",
+      "question": "Fibonacci retracement ko‘proq nima uchun ishlatiladi?",
+      "options": [
+        "Ehtimoliy qaytish hududlarini o‘lchash uchun",
+        "Savdo hajmini hisoblash uchun",
+        "Foiz stavkasini topish uchun",
+        "Spreadni yo‘qotish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Fibonacci retracement trend ichidagi ehtimoliy pullback darajalarini belgilashda ishlatiladi."
+    },
+    {
+      "id": 32,
+      "category": "Texnik tahlil",
+      "level": "Intermediate",
+      "question": "Volume indikatorining asosiy vazifasi nima?",
+      "options": [
+        "Savdo faolligi yoki hajmi haqida ma'lumot berish",
+        "Kelajak narxini kafolatlash",
+        "Stop Lossni avtomatik tanlash",
+        "Foiz stavkasini o‘lchash"
+      ],
+      "answer": 0,
+      "explanation": "Volume savdo faolligini ko‘rsatadi; Forex spotda ko‘pincha broker tick volume taqdim etadi."
+    },
+    {
+      "id": 33,
+      "category": "Texnik tahlil",
+      "level": "Intermediate",
+      "question": "Timeframe nima?",
+      "options": [
+        "Bitta sham qamrab oladigan vaqt oralig‘i",
+        "Broker turi",
+        "Pozitsiya hajmi",
+        "Hisob turi"
+      ],
+      "answer": 0,
+      "explanation": "Timeframe har bir sham yoki bar qamrab oladigan vaqtni bildiradi."
+    },
+    {
+      "id": 34,
+      "category": "Texnik tahlil",
+      "level": "Intermediate",
+      "question": "Multi-timeframe analysis nima?",
+      "options": [
+        "Bir nechta timeframe'ni birgalikda tahlil qilish",
+        "Faqat M1 da savdo qilish",
+        "Bir nechta broker ochish",
+        "Bir vaqtda ko‘p pozitsiya ochish"
+      ],
+      "answer": 0,
+      "explanation": "Yuqori timeframe kontekst, past timeframe esa kirish nuqtasini aniqlashga yordam berishi mumkin."
+    },
+    {
+      "id": 35,
+      "category": "Texnik tahlil",
+      "level": "Intermediate",
+      "question": "Indikator signali va narx harakati zid bo‘lsa, nima qilish ma'qul?",
+      "options": [
+        "Indikatorga ko‘r-ko‘rona ishonish",
+        "Kontekstni qayta baholash va shoshilmaslik",
+        "Lotni oshirish",
+        "Stop Lossni olib tashlash"
+      ],
+      "answer": 1,
+      "explanation": "Zid signallar noaniqlikni oshiradi; savdo rejasiga mos kelmasa, savdodan voz kechish ham qaror."
+    },
+    {
+      "id": 36,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Hisob $2,000 va bitta savdo riski 1% bo‘lsa, rejalashtirilgan pul riski qancha?",
+      "options": [
+        "$2",
+        "$20",
+        "$100",
+        "$200"
+      ],
+      "answer": 1,
+      "explanation": "$2,000 × 1% = $20."
+    },
+    {
+      "id": 37,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Risk/Reward 1:3 nimani anglatadi?",
+      "options": [
+        "1 birlik risk evaziga 3 birlik potensial foyda",
+        "3 birlik risk evaziga 1 birlik foyda",
+        "Uchta savdo ochish",
+        "100% yutuq ehtimoli"
+      ],
+      "answer": 0,
+      "explanation": "1:3 nisbatda rejalashtirilgan foyda riskdan uch baravar katta."
+    },
+    {
+      "id": 38,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Risk/Reward 1:2 bo‘lsa, 5 ta savdodan 2 tasi TP, 3 tasi SL bo‘lsa, xarajatlarsiz natija qanday?",
+      "options": [
+        "-1R",
+        "+1R",
+        "+2R",
+        "0R"
+      ],
+      "answer": 1,
+      "explanation": "2 × 2R foyda = 4R; 3 × 1R zarar = 3R; sof natija +1R."
+    },
+    {
+      "id": 39,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Pozitsiya hajmini aniqlashda eng muhim omillar qaysilar?",
+      "options": [
+        "Faqat leverage",
+        "Risk summasi, Stop Loss masofasi va instrument qiymati",
+        "Faqat balans",
+        "Faqat timeframe"
+      ],
+      "answer": 1,
+      "explanation": "Pozitsiya hajmi risk byudjeti va Stop Loss masofasiga mos hisoblanishi kerak."
+    },
+    {
+      "id": 40,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Stop Loss masofasi kengaysa, bir xil pul riskini saqlash uchun lot odatda qanday o‘zgaradi?",
+      "options": [
+        "Kattalashadi",
+        "Kichrayadi",
+        "O‘zgarmaydi",
+        "Cheksiz bo‘ladi"
+      ],
+      "answer": 1,
+      "explanation": "Stop Loss masofasi kengaysa, bir xil pul riskida pozitsiya hajmi kamaytiriladi."
+    },
+    {
+      "id": 41,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Kunlik maksimal zarar limiti nima uchun kerak?",
+      "options": [
+        "Zararni cheksiz oshirish uchun",
+        "Bir kunda ortiqcha risk va hissiy savdoni cheklash uchun",
+        "Foydani kafolatlash uchun",
+        "Spreadni yo‘qotish uchun"
+      ],
+      "answer": 1,
+      "explanation": "Kunlik limit kapitalni va qaror sifatini himoya qilishga yordam beradi."
+    },
+    {
+      "id": 42,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Ketma-ket zararlar bo‘lganda lotni oshirish qanday xavf tug‘diradi?",
+      "options": [
+        "Drawdown tezlashishi mumkin",
+        "Risk kamayadi",
+        "Yutuq ehtimoli kafolatlanadi",
+        "Spread yo‘qoladi"
+      ],
+      "answer": 0,
+      "explanation": "Zarardan keyin lotni oshirish yo‘qotishlarni tez kattalashtirishi mumkin."
+    },
+    {
+      "id": 43,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Drawdown nima?",
+      "options": [
+        "Hisobning cho‘qqi qiymatidan pasayishi",
+        "Bir savdodagi foyda",
+        "Spread miqdori",
+        "Savdo vaqti"
+      ],
+      "answer": 0,
+      "explanation": "Drawdown hisob kapitalining avvalgi cho‘qqisidan pasayishini o‘lchaydi."
+    },
+    {
+      "id": 44,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Diversifikatsiya nimaga xizmat qiladi?",
+      "options": [
+        "Barcha riskni yo‘qotishga",
+        "Riskni turli aktiv yoki strategiyalar bo‘yicha taqsimlashga",
+        "Foydani kafolatlashga",
+        "Har doim ko‘proq leverage olishga"
+      ],
+      "answer": 1,
+      "explanation": "Diversifikatsiya ayrim risklarni taqsimlashi mumkin, lekin umumiy bozor riskini yo‘q qilmaydi."
+    },
+    {
+      "id": 45,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Bir-biriga kuchli bog‘liq instrumentlarda bir xil yo‘nalishda pozitsiya ochish nimani oshirishi mumkin?",
+      "options": [
+        "Umumiy portfel riskini",
+        "Foyda kafolatini",
+        "Likvidlikni doim",
+        "Stop Loss aniqligini"
+      ],
+      "answer": 0,
+      "explanation": "Korrelyatsiyalangan pozitsiyalar umumiy ekspozitsiyani kutilganidan yuqori qilishi mumkin."
+    },
+    {
+      "id": 46,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Slippage nima?",
+      "options": [
+        "Buyurtma kutilgan narxdan boshqa narxda bajarilishi",
+        "Komissiyaning qaytarilishi",
+        "Narxning o‘zgarmasligi",
+        "Hisobni to‘ldirish"
+      ],
+      "answer": 0,
+      "explanation": "Slippage tez bozor yoki past likvidlikda buyurtma kutilgan narxdan farqli bajarilishidir."
+    },
+    {
+      "id": 47,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "News paytida spread kengayishi nimaga olib kelishi mumkin?",
+      "options": [
+        "Savdo xarajatlari va bajarilish xavfi oshishiga",
+        "Risk yo‘qolishiga",
+        "Har doim foydaga",
+        "Narx to‘xtashiga"
+      ],
+      "answer": 0,
+      "explanation": "Yangiliklarda likvidlik va volatilnost o‘zgarib, spread kengayishi mumkin."
+    },
+    {
+      "id": 48,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Riskni 1% dan 3% ga oshirish nimani anglatadi?",
+      "options": [
+        "Har savdodagi rejalashtirilgan zarar uch baravar bo‘lishi mumkin",
+        "Foyda uch baravar kafolatlanadi",
+        "Yutuq ehtimoli oshadi",
+        "Komissiya kamayadi"
+      ],
+      "answer": 0,
+      "explanation": "Boshqa shartlar teng bo‘lsa, risk summasi uch baravar oshadi."
+    },
+    {
+      "id": 49,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Risk menejmentda equity va balance farqi nimada?",
+      "options": [
+        "Balance ochiq pozitsiya natijasini ham hisoblaydi",
+        "Equity ochiq pozitsiyalarning joriy foyda/zararini ham aks ettiradi",
+        "Ikkalasi doim teng",
+        "Equity faqat bonus"
+      ],
+      "answer": 1,
+      "explanation": "Balance yopilgan operatsiyalarni aks ettiradi; equity odatda floating P/L ni ham qo‘shadi."
+    },
+    {
+      "id": 50,
+      "category": "Risk menejment",
+      "level": "Intermediate",
+      "question": "Savdo rejasi bo‘yicha setup mavjud emas. Eng to‘g‘ri qaror qaysi?",
+      "options": [
+        "Majburan savdo ochish",
+        "Bozorni kutish va savdo qilmaslik",
+        "Lotni oshirish",
+        "Tasodifiy yo‘nalish tanlash"
+      ],
+      "answer": 1,
+      "explanation": "Setup yo‘q bo‘lsa, savdo qilmaslik ham intizomli qarordir."
+    },
+    {
+      "id": 51,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Markaziy bank foiz stavkasini oshirsa, valyutaga qanday ta'sir bo‘lishi mumkin?",
+      "options": [
+        "Valyuta jozibadorligi oshishi mumkin",
+        "Valyuta doim qadrsizlanadi",
+        "Hech qanday ta'sir bo‘lmaydi",
+        "Bozor yopiladi"
+      ],
+      "answer": 0,
+      "explanation": "Yuqoriroq stavkalar valyutani qo‘llab-quvvatlashi mumkin, ammo bozor kutilmalari va boshqa omillar muhim."
+    },
+    {
+      "id": 52,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "NFP hisobotida asosan nima o‘lchanadi?",
+      "options": [
+        "AQSH qishloq xo‘jaligidan tashqari bandlik o‘zgarishi",
+        "AQSH oltin zaxirasi",
+        "Yevropa inflyatsiyasi",
+        "Neft ishlab chiqarish"
+      ],
+      "answer": 0,
+      "explanation": "NFP AQSH qishloq xo‘jaligidan tashqari ish o‘rinlari o‘zgarishini ko‘rsatadi."
+    },
+    {
+      "id": 53,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "CPI ko‘rsatkichi nimani o‘lchaydi?",
+      "options": [
+        "Iste'mol narxlari inflyatsiyasini",
+        "Ishsizlikni",
+        "Eksport hajmini",
+        "Foiz stavkasini"
+      ],
+      "answer": 0,
+      "explanation": "Consumer Price Index iste'molchilar to‘laydigan tovar va xizmatlar narxlari o‘zgarishini o‘lchaydi."
+    },
+    {
+      "id": 54,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "FOMC nima bilan shug‘ullanadi?",
+      "options": [
+        "AQSH Federal Reserve pul-kredit siyosati bo‘yicha qarorlar",
+        "OPEK neft kvotalari",
+        "Yevropa futboli",
+        "Xitoy bojxona siyosati"
+      ],
+      "answer": 0,
+      "explanation": "FOMC AQSH Federal Reserve tizimining pul-kredit siyosati bo‘yicha asosiy qo‘mitasidir."
+    },
+    {
+      "id": 55,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "GDP nimani bildiradi?",
+      "options": [
+        "Yalpi ichki mahsulot",
+        "Oylik inflyatsiya",
+        "Ishsizlik darajasi",
+        "Valyuta kursi"
+      ],
+      "answer": 0,
+      "explanation": "GDP mamlakat hududida ishlab chiqarilgan yakuniy tovar va xizmatlar qiymatini o‘lchaydi."
+    },
+    {
+      "id": 56,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Markaziy bankning dovish pozitsiyasi odatda nimani anglatadi?",
+      "options": [
+        "Nisbatan yumshoq pul-kredit siyosatiga moyillik",
+        "Stavkani doim oshirish",
+        "Valyutani taqiqlash",
+        "Inflyatsiyani hisoblamaslik"
+      ],
+      "answer": 0,
+      "explanation": "Dovish yondashuv odatda iqtisodiyotni qo‘llab-quvvatlash va stavkalarni pasaytirishga moyillikni anglatadi."
+    },
+    {
+      "id": 57,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Hawkish signal odatda qanday talqin qilinadi?",
+      "options": [
+        "Inflyatsiyaga qarshi qat'iyroq siyosat ehtimoli",
+        "Stavkalarni keskin pasaytirish",
+        "Pul-kredit siyosati yo‘qligi",
+        "Bozor yopilishi"
+      ],
+      "answer": 0,
+      "explanation": "Hawkish signal stavkalarni yuqoriroq saqlash yoki oshirishga moyillikni bildirishi mumkin."
+    },
+    {
+      "id": 58,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Iqtisodiy ma'lumot kutilganidan yaxshi chiqsa, valyuta nega baribir tushishi mumkin?",
+      "options": [
+        "Bozor bu natijani oldindan narxga kiritgan yoki boshqa omillar ustun bo‘lgan bo‘lishi mumkin",
+        "Bu imkonsiz",
+        "Broker narxni o‘zgartira olmaydi",
+        "Valyuta juftligi ishlamaydi"
+      ],
+      "answer": 0,
+      "explanation": "Bozor faqat raqamga emas, kutilmaga nisbatan farq va kelajak siyosatiga ham reaksiya qiladi."
+    },
+    {
+      "id": 59,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Economic calendar nima uchun ishlatiladi?",
+      "options": [
+        "Muhim iqtisodiy e'lonlar vaqtini kuzatish uchun",
+        "Grafik rangini o‘zgartirish uchun",
+        "Lotni avtomatik oshirish uchun",
+        "Hisobni ochish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Iqtisodiy kalendar rejalashtirilgan ma'lumot va markaziy bank voqealarini kuzatishga yordam beradi."
+    },
+    {
+      "id": 60,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Oltin narxiga qaysi omillar ta'sir qilishi mumkin?",
+      "options": [
+        "Real foiz stavkalari, USD, xavfsiz aktivlarga talab",
+        "Faqat hafta kuni",
+        "Faqat bitta indikator",
+        "Faqat broker spreadi"
+      ],
+      "answer": 0,
+      "explanation": "Oltin narxiga real stavkalar, dollar, geosiyosiy xavf va investor talabi kabi omillar ta'sir qiladi."
+    },
+    {
+      "id": 61,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "AQSH dollari indeksi (DXY) nimani o‘lchaydi?",
+      "options": [
+        "USD ning tanlangan valyutalar savatiga nisbatan qiymatini",
+        "Oltin narxini",
+        "AQSH aksiyalari sonini",
+        "Neft ishlab chiqarishni"
+      ],
+      "answer": 0,
+      "explanation": "DXY dollarni bir nechta asosiy valyutalarga nisbatan o‘lchaydigan indeksdir."
+    },
+    {
+      "id": 62,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Markaziy bank bayonoti nima uchun muhim?",
+      "options": [
+        "Kelajakdagi siyosat bo‘yicha yo‘nalish va kutilmalarni berishi mumkin",
+        "Faqat tarixiy narxni ko‘rsatadi",
+        "Savdo hajmini kafolatlaydi",
+        "Spreadni belgilaydi"
+      ],
+      "answer": 0,
+      "explanation": "Bayonotdagi ohang va prognozlar bozor kutilmalarini o‘zgartirishi mumkin."
+    },
+    {
+      "id": 63,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Ishsizlik darajasi oshishi har doim valyutani zaiflashtiradimi?",
+      "options": [
+        "Ha, har doim",
+        "Yo‘q, kontekst va boshqa ko‘rsatkichlar ham muhim",
+        "Faqat oltinni tushiradi",
+        "Hech qachon ta'sir qilmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Bozor reaksiyasi boshqa bandlik ma'lumotlari, inflyatsiya va markaziy bank siyosatiga ham bog‘liq."
+    },
+    {
+      "id": 64,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Geosiyosiy keskinlik kuchaysa, oltinda qanday talab paydo bo‘lishi mumkin?",
+      "options": [
+        "Xavfsiz aktiv sifatida talab oshishi mumkin",
+        "Oltin savdosi to‘xtaydi",
+        "Oltin doim nolga tushadi",
+        "Hech qanday o‘zgarish bo‘lmaydi"
+      ],
+      "answer": 0,
+      "explanation": "Noaniqlik davrida ayrim investorlar oltinni xavfsiz aktiv sifatida ko‘rishi mumkin, lekin bu kafolatlangan reaksiya emas."
+    },
+    {
+      "id": 65,
+      "category": "Fundamental tahlil",
+      "level": "Intermediate",
+      "question": "Actual, Forecast va Previous nimani anglatadi?",
+      "options": [
+        "Haqiqiy natija, prognoz va oldingi natija",
+        "Uchta broker turi",
+        "Uchta timeframe",
+        "Uchta order turi"
+      ],
+      "answer": 0,
+      "explanation": "Economic calendar'da Actual — chiqqan natija, Forecast — kutilma, Previous — oldingi ko‘rsatkich."
+    },
+    {
+      "id": 66,
+      "category": "Trading psixologiyasi",
+      "level": "Intermediate",
+      "question": "FOMO tradingda nimani anglatadi?",
+      "options": [
+        "Imkoniyatni qo‘ldan boy berish qo‘rquvi bilan shoshilib kirish",
+        "Riskni hisoblash",
+        "Bozorni kutish",
+        "Savdo jurnalini yuritish"
+      ],
+      "answer": 0,
+      "explanation": "FOMO treyderni rejasiz, kechikkan yoki ortiqcha riskli qarorlarga undashi mumkin."
+    },
+    {
+      "id": 67,
+      "category": "Trading psixologiyasi",
+      "level": "Intermediate",
+      "question": "Revenge trading nima?",
+      "options": [
+        "Zarardan keyin uni tez qaytarish maqsadida hissiyot bilan savdo qilish",
+        "Strategiyani test qilish",
+        "Riskni kamaytirish",
+        "Pozitsiyani qisman yopish"
+      ],
+      "answer": 0,
+      "explanation": "Revenge trading ko‘pincha intizom buzilishi va ortiqcha risk bilan kechadi."
+    },
+    {
+      "id": 68,
+      "category": "Trading psixologiyasi",
+      "level": "Intermediate",
+      "question": "Savdo jurnali nima uchun kerak?",
+      "options": [
+        "Qarorlar va natijalarni tahlil qilib, xatolarni aniqlash uchun",
+        "Faqat foydani ko‘rsatish uchun",
+        "Brokerga reklama qilish uchun",
+        "Signal olish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Jurnal strategiya, ijro va psixologik xatti-harakatlarni tahlil qilishga yordam beradi."
+    },
+    {
+      "id": 69,
+      "category": "Trading psixologiyasi",
+      "level": "Intermediate",
+      "question": "Ketma-ket uchta zarar strategiya ishlamasligini isbotlaydimi?",
+      "options": [
+        "Ha, har doim",
+        "Yo‘q, xulosa uchun yetarli statistik namuna kerak",
+        "Faqat M1 da isbotlaydi",
+        "Zararlar hisoblanmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Kichik namuna tasodifiy tebranish bo‘lishi mumkin; strategiya yetarli savdo statistikasi bilan baholanadi."
+    },
+    {
+      "id": 70,
+      "category": "Trading psixologiyasi",
+      "level": "Intermediate",
+      "question": "Rejaga muvofiq Stop Loss bilan yopilgan zarar qanday qaralishi kerak?",
+      "options": [
+        "Intizomli savdoning normal natijalaridan biri",
+        "Har doim xato",
+        "Strategiyani darhol tashlash sababi",
+        "Lotni oshirish signali"
+      ],
+      "answer": 0,
+      "explanation": "To‘g‘ri bajarilgan risk chegarasi zararli savdoni nazorat qilishning bir qismidir."
+    },
+    {
+      "id": 71,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Overtrading nima?",
+      "options": [
+        "Rejadan ortiqcha yoki keraksiz ko‘p savdo qilish",
+        "Faqat uzoq muddat ushlash",
+        "Savdo qilmaslik",
+        "Faqat demo hisob"
+      ],
+      "answer": 0,
+      "explanation": "Overtrading komissiya, stress va xatolarni ko‘paytirishi mumkin."
+    },
+    {
+      "id": 72,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Treyder kuchli hissiyot sezsa, qanday yo‘l tutishi ma'qul?",
+      "options": [
+        "Savdoni majburlash",
+        "Tanaffus qilib, reja va holatini qayta baholash",
+        "Lotni oshirish",
+        "Stop Lossni olib tashlash"
+      ],
+      "answer": 1,
+      "explanation": "Hissiyot qaror sifatini buzayotgan bo‘lsa, tanaffus qilish xavfni kamaytiradi."
+    },
+    {
+      "id": 73,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Intizom nimani anglatadi?",
+      "options": [
+        "Reja va qoidalarga izchil amal qilish",
+        "Har kuni foyda qilish",
+        "Har bir signalga kirish",
+        "Bozorni taxmin qilish"
+      ],
+      "answer": 0,
+      "explanation": "Intizom — natijadan qat'i nazar, oldindan belgilangan jarayonga rioya qilish."
+    },
+    {
+      "id": 74,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Sabr tradingda nima uchun muhim?",
+      "options": [
+        "Faqat sifatli setupni kutish va shoshilmaslik uchun",
+        "Har qanday zarar pozitsiyasini ushlab turish uchun",
+        "Stop Lossni olib tashlash uchun",
+        "Ko‘proq savdo qilish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Sabr rejasiz kirishlarni kamaytirib, tanlangan setupni kutishga yordam beradi."
+    },
+    {
+      "id": 75,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Yutuqli savdodan keyin haddan tashqari ishonch paydo bo‘lsa, qanday xavf bor?",
+      "options": [
+        "Riskni asossiz oshirish",
+        "Spread kamayishi",
+        "Strategiya kafolatlanishi",
+        "Bozor yopilishi"
+      ],
+      "answer": 0,
+      "explanation": "Overconfidence keyingi savdolarda qoidalardan chetga chiqishga olib kelishi mumkin."
+    },
+    {
+      "id": 76,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Trading natijasini faqat pul bilan baholash nega yetarli emas?",
+      "options": [
+        "Jarayon sifati, risk va qoidalarga rioya ham muhim",
+        "Pul natijasi hech qachon muhim emas",
+        "Faqat indikator kerak",
+        "Foyda doim tasodif"
+      ],
+      "answer": 0,
+      "explanation": "Qisqa muddatli foyda yaxshi qaror bo‘lmagan savdodan ham kelishi mumkin; jarayonni ham baholash kerak."
+    },
+    {
+      "id": 77,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Treyderning shaxsiy charchog‘i savdoga qanday ta'sir qilishi mumkin?",
+      "options": [
+        "Diqqat va qaror sifatini pasaytirishi mumkin",
+        "Har doim foydani oshiradi",
+        "Spreadni toraytiradi",
+        "Bozor yo‘nalishini o‘zgartiradi"
+      ],
+      "answer": 0,
+      "explanation": "Charchoq diqqat, sabr va impuls nazoratiga salbiy ta'sir qilishi mumkin."
+    },
+    {
+      "id": 78,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Strategiya qoidalarini tez-tez o‘zgartirish qanday muammo tug‘diradi?",
+      "options": [
+        "Natijalarni taqqoslash va tizimni baholash qiyinlashadi",
+        "Risk doim kamayadi",
+        "Foyda kafolatlanadi",
+        "Bozor aniqroq bo‘ladi"
+      ],
+      "answer": 0,
+      "explanation": "Doimiy o‘zgarishlar statistikani buzadi va qaysi omil natijaga ta'sir qilganini aniqlashni qiyinlashtiradi."
+    },
+    {
+      "id": 79,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Savdo qilmaslik qachon to‘g‘ri qaror bo‘lishi mumkin?",
+      "options": [
+        "Setup yo‘q yoki risk shartlari mos kelmasa",
+        "Har doim noto‘g‘ri",
+        "Faqat zarar bo‘lganda",
+        "Faqat dam olish kunlari"
+      ],
+      "answer": 0,
+      "explanation": "Savdo qilmaslik ham kapital va intizomni himoya qiluvchi qaror bo‘lishi mumkin."
+    },
+    {
+      "id": 80,
+      "category": "Trading psixologiyasi",
+      "level": "Advanced",
+      "question": "Maqsadni jarayon bilan bog‘lashga qaysi misol mos?",
+      "options": [
+        "Bugun 5% foyda qilish",
+        "Har bir savdoda riskni oldindan belgilash va qoidalarga amal qilish",
+        "Zararni albatta qaytarish",
+        "Har kuni savdo ochish"
+      ],
+      "answer": 1,
+      "explanation": "Jarayon maqsadi treyder nazorat qila oladigan harakatlarga qaratiladi."
+    },
+    {
+      "id": 81,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Narx resistance ustiga chiqdi, ammo sham yopilishidan oldin daraja ostiga qaytdi. Qanday ehtimol bor?",
+      "options": [
+        "False breakout",
+        "Tasdiqlangan breakout",
+        "Har doim trend almashdi",
+        "Spread yo‘qoldi"
+      ],
+      "answer": 0,
+      "explanation": "Bu false breakout bo‘lishi mumkin; keyingi narx harakati va kontekst bilan tasdiqlash kerak."
+    },
+    {
+      "id": 82,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Hisob $5,000. Reja bo‘yicha risk 0.5%. Maksimal rejalashtirilgan pul riski qancha?",
+      "options": [
+        "$5",
+        "$25",
+        "$50",
+        "$250"
+      ],
+      "answer": 1,
+      "explanation": "$5,000 × 0.5% = $25."
+    },
+    {
+      "id": 83,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Savdo tizimida win rate 40%, o‘rtacha yutuq 2R, o‘rtacha zarar 1R. Xarajatlarsiz expectancy qancha?",
+      "options": [
+        "-0.2R",
+        "+0.2R",
+        "+0.8R",
+        "0R"
+      ],
+      "answer": 1,
+      "explanation": "Expectancy = 0.4×2R − 0.6×1R = +0.2R har savdoga."
+    },
+    {
+      "id": 84,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Bir xil setup bo‘yicha 100 ta savdo backtest qilingan. Keyingi qadamda nimaga e'tibor berish kerak?",
+      "options": [
+        "Faqat eng yaxshi savdolarni tanlash",
+        "Out-of-sample yoki forward test va real ijro xarajatlarini baholash",
+        "Riskni darhol oshirish",
+        "Natijani kafolat deb olish"
+      ],
+      "answer": 1,
+      "explanation": "Backtest tarixiy ma'lumotga moslashib qolishi mumkin; mustaqil va forward sinov muhim."
+    },
+    {
+      "id": 85,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Backtestda look-ahead bias nima?",
+      "options": [
+        "Kelajakdagi ma'lumotdan qaror paytida foydalanib yuborish",
+        "Spreadni hisoblash",
+        "Stop Loss qo‘yish",
+        "Savdoni demo qilish"
+      ],
+      "answer": 0,
+      "explanation": "Look-ahead bias strategiyaga o‘sha paytda mavjud bo‘lmagan ma'lumotni kiritadi."
+    },
+    {
+      "id": 86,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Strategiya 60% win rate va 1:1 Risk/Reward ko‘rsatmoqda. Komissiya va slippage bo‘lmasa, expectancy qancha?",
+      "options": [
+        "+0.2R",
+        "-0.2R",
+        "+0.6R",
+        "0R"
+      ],
+      "answer": 0,
+      "explanation": "0.6×1R − 0.4×1R = +0.2R har savdoga."
+    },
+    {
+      "id": 87,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Narx sizning pozitsiyangizga qarshi keskin gap bilan ochildi. Stop Loss qaysi narxda bajarilishi mumkin?",
+      "options": [
+        "Har doim belgilangan narxda",
+        "Keyingi mavjud narxda, slippage bilan",
+        "Faqat ochilish narxida",
+        "Hech qachon bajarilmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Gap paytida stop buyurtma belgilangan narxda bajarilmasligi, keyingi mavjud narxda bajarilishi mumkin."
+    },
+    {
+      "id": 88,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Bir vaqtning o‘zida XAUUSD va USDCHF pozitsiyalari ochiq. Umumiy riskni baholashda nima qilish kerak?",
+      "options": [
+        "Har birini alohida ko‘rib, korrelyatsiya va umumiy USD ekspozitsiyasini ham hisobga olish",
+        "Faqat eng katta lotni hisoblash",
+        "Korrelyatsiyani doim nol deb olish",
+        "Faqat foydali pozitsiyani hisoblash"
+      ],
+      "answer": 0,
+      "explanation": "Instrumentlar o‘rtasidagi bog‘liqlik umumiy portfel riskini o‘zgartirishi mumkin."
+    },
+    {
+      "id": 89,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Yuqori timeframe ko‘tariluvchi, past timeframe pasayuvchi trendda. Qanday yondashuv to‘g‘riroq?",
+      "options": [
+        "Timeframe kontekstini aniqlab, setup qoidalariga mos kelishini kutish",
+        "Darhol sell ochish",
+        "Darhol buy ochish",
+        "Timeframe'larni e'tiborsiz qoldirish"
+      ],
+      "answer": 0,
+      "explanation": "Past timeframe harakati yuqori timeframe ichidagi pullback bo‘lishi mumkin; reja va tasdiq zarur."
+    },
+    {
+      "id": 90,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "NFP e'lonidan oldin spread keskin kengaydi. Bu nimani anglatishi mumkin?",
+      "options": [
+        "Likvidlik sharoiti yomonlashgan va ijro xarajati oshgan bo‘lishi mumkin",
+        "Bozor xavfsiz bo‘lib qoldi",
+        "Stop Loss kafolatlandi",
+        "Narx endi o‘zgarmaydi"
+      ],
+      "answer": 0,
+      "explanation": "Yangilik oldidan likvidlik pasayishi va noaniqlik spreadni kengaytirishi mumkin."
+    },
+    {
+      "id": 91,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Pozitsiya foydada, lekin savdo rejasi bo‘yicha TP hali yetmagan. Qanday qaror kerak?",
+      "options": [
+        "Faqat qo‘rquv sabab pozitsiyani yopish",
+        "Oldindan belgilangan boshqaruv qoidalariga amal qilish",
+        "Stop Lossni olib tashlash",
+        "Lotni ikki baravar qilish"
+      ],
+      "answer": 1,
+      "explanation": "Pozitsiyani boshqarish avvaldan belgilangan qoidalarga asoslanishi kerak."
+    },
+    {
+      "id": 92,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Savdo setupi mavjud, lekin Stop Loss joyi mantiqan aniqlanmayapti. Nima qilish kerak?",
+      "options": [
+        "Stop Loss qo‘ymasdan kirish",
+        "Savdoni o'tkazib yuborish yoki setupni qayta baholash",
+        "Tasodifiy SL qo‘yish",
+        "Riskni yashirish"
+      ],
+      "answer": 1,
+      "explanation": "Aniq invalidatsiya nuqtasi bo‘lmasa, pozitsiya riskini hisoblash qiyin; savdoni o'tkazib yuborish ma'qul bo‘lishi mumkin."
+    },
+    {
+      "id": 93,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Strategiya foydali, ammo maksimal drawdown treyderning belgilangan chegarasidan yuqori. Nima qilish kerak?",
+      "options": [
+        "Drawdownni e'tiborsiz qoldirish",
+        "Risk, pozitsiya hajmi va strategiya mosligini qayta baholash",
+        "Leverage oshirish",
+        "Faqat foydali savdolarni ko‘rsatish"
+      ],
+      "answer": 1,
+      "explanation": "Strategiya foydasi bilan birga drawdown ham treyderning risk bardoshiga mos bo‘lishi kerak."
+    },
+    {
+      "id": 94,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Demo hisobda natija yaxshi, real hisobda esa ijro yomon. Qaysi omillarni tekshirish kerak?",
+      "options": [
+        "Spread, slippage, komissiya, likvidlik va psixologik farq",
+        "Faqat indikator rangi",
+        "Faqat grafik foni",
+        "Faqat hisob nomi"
+      ],
+      "answer": 0,
+      "explanation": "Demo va real muhitdagi ijro shartlari hamda psixologiya farq qilishi mumkin."
+    },
+    {
+      "id": 95,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Treyder 10 ta savdoda 7 ta yutuq qildi, lekin umumiy natija manfiy. Eng ehtimoliy izoh?",
+      "options": [
+        "Yutuqli savdolarning o‘rtacha foydasi zararli savdolardan kichik",
+        "Win rate 70% bo‘lsa zarar imkonsiz",
+        "Broker foydani o‘chirgan",
+        "Risk/Reward ahamiyatsiz"
+      ],
+      "answer": 0,
+      "explanation": "Win rate yuqori bo‘lishi yetarli emas; o‘rtacha yutuq va zarar hajmi ham muhim."
+    },
+    {
+      "id": 96,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Narx muhim darajani katta sham bilan yorib o‘tdi. Kirishdan oldin qaysi savol muhim?",
+      "options": [
+        "Breakout qaysi timeframe va kontekstda tasdiqlangan, risk qayerda invalidatsiya bo‘ladi?",
+        "Qancha tez lotni oshirish mumkin?",
+        "Stop Loss kerakmi?",
+        "Foyda kafolatlanganmi?"
+      ],
+      "answer": 0,
+      "explanation": "Kuchli shamning o‘zi yetarli emas; kontekst, tasdiq va risk nuqtasi aniqlanishi kerak."
+    },
+    {
+      "id": 97,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Bir kunda belgilangan maksimal zarar limitiga yetdingiz. Keyingi to‘g‘ri qadam?",
+      "options": [
+        "Yangi savdoni to‘xtatish va kunlik limitga rioya qilish",
+        "Zararni qaytarish uchun yana savdo qilish",
+        "Lotni oshirish",
+        "Stop Lossni olib tashlash"
+      ],
+      "answer": 0,
+      "explanation": "Kunlik limitga yetgach savdoni to‘xtatish rejaning bir qismi bo‘lishi kerak."
+    },
+    {
+      "id": 98,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Strategiya faqat bitta instrument va bitta timeframe'da foyda ko‘rsatdi. Uni boshqa bozorlarga ko‘chirish mumkinmi?",
+      "options": [
+        "Ha, natija hamma joyda bir xil",
+        "Yo‘q, boshqa instrument va timeframe'da alohida tekshirish kerak",
+        "Faqat lotni o‘zgartirish kifoya",
+        "Backtest shart emas"
+      ],
+      "answer": 1,
+      "explanation": "Bozor xususiyatlari farq qiladi; strategiyani yangi instrument yoki timeframe'da qayta sinash zarur."
+    },
+    {
+      "id": 99,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Treyder statistikada faqat foydali savdolarni qayd etsa, qanday muammo yuzaga keladi?",
+      "options": [
+        "Natija noto‘g‘ri va biryoqlama baholanadi",
+        "Win rate aniq bo‘ladi",
+        "Drawdown kamayadi",
+        "Strategiya isbotlanadi"
+      ],
+      "answer": 0,
+      "explanation": "Barcha savdolar, jumladan zararlar ham qayd etilmasa, tahlil ishonchsiz bo‘ladi."
+    },
+    {
+      "id": 100,
+      "category": "Amaliy vaziyatlar",
+      "level": "Advanced",
+      "question": "Trading tizimining barqarorligini baholash uchun qaysi yondashuv ma'qul?",
+      "options": [
+        "Yetarli namuna, turli bozor sharoitlari, xarajatlar va risk ko‘rsatkichlarini birga tahlil qilish",
+        "Bitta katta foydali savdoga qarash",
+        "Faqat win rate'ni ko‘rish",
+        "Faqat eng yaxshi oy natijasini tanlash"
+      ],
+      "answer": 0,
+      "explanation": "Barqarorlikni baholash uchun ko‘p savdo, turli sharoit va riskga moslashtirilgan ko‘rsatkichlar kerak."
+    }
+  ]
+}
