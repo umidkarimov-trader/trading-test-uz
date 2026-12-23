@@ -125,8 +125,15 @@ class handler(BaseHTTPRequestHandler):
 
             self.send_json(200, {"ok": True, "saved": True})
 
-        except HTTPError as error:
-            self.send_json(502, {"error": f"Database HTTP error: {error.code}"})
+                except HTTPError as error:
+            try:
+                details = error.read().decode("utf-8", "replace")
+            except Exception:
+                details = str(error)
+            self.send_json(502, {
+                "error": f"Database HTTP error: {error.code}",
+                "details": details[:1000]
+            })
 
         except (URLError, TimeoutError):
             self.send_json(502, {"error": "Database connection failed"})
