@@ -125,7 +125,19 @@ class handler(BaseHTTPRequestHandler):
 
             self.send_json(200, {"ok": True, "saved": True})
 
-                except HTTPError as error:
+                       except HTTPError as error:
+            details = error.read().decode("utf-8", "replace")
+            print("SUPABASE HTTP ERROR:", error.code, details, flush=True)
+            self.send_json(502, {
+                "error": f"Database HTTP error: {error.code}",
+                "details": details[:1000]
+            })
+        except (URLError, TimeoutError) as error:
+            print("SUPABASE CONNECTION ERROR:", repr(error), flush=True)
+            self.send_json(502, {"error": "Database connection failed"})
+        except Exception as error:
+            print("UNEXPECTED ERROR:", repr(error), flush=True)
+            self.send_json(500, {"error": "Unexpected server error"})
             try:
                 details = error.read().decode("utf-8", "replace")
             except Exception:
