@@ -9,47 +9,29 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 
-def verify_telegram_init_data(init_data, bot_token):
+def verify_init_data(init_data: str, bot_token: str):
     try:
         pairs = dict(parse_qsl(init_data, keep_blank_values=True))
         received_hash = pairs.pop("hash", None)
-
         if not received_hash:
             return None
-
-        check_string = "\n".join(
-            f"{key}={value}" for key, value in sorted(pairs.items())
-        )
-
-        secret = hmac.new(
-            b"WebAppData", bot_token.encode(), hashlib.sha256
-        ).digest()
-
-        expected = hmac.new(
-            secret, check_string.encode(), hashlib.sha256
-        ).hexdigest()
-
+        check_string = "\n".join(f"{k}={v}" for k, v in sorted(pairs.items()))
+        secret = hmac.new(b"WebAppData", bot_token.encode(), hashlib.sha256).digest()
+        expected = hmac.new(secret, check_string.encode(), hashlib.sha256).hexdigest()
         if not hmac.compare_digest(expected, received_hash):
             return None
-
         auth_date = int(pairs.get("auth_date", "0"))
-
-        if auth_date <= 0 or int(time.time()) - auth_date > 86400:
+        if auth_date <= 0 or abs(int(time.time()) - auth_date) > 86400:
             return None
-
         user = json.loads(pairs.get("user", "{}"))
-
         return user if isinstance(user.get("id"), int) else None
-
     except (ValueError, TypeError, json.JSONDecodeError):
         return None
 
 
 class handler(BaseHTTPRequestHandler):
-
     def send_json(self, status, payload):
         data = json.dumps(payload).encode("utf-8")
-
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Cache-Control", "no-store")
@@ -65,19 +47,16 @@ class handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             length = int(self.headers.get("Content-Length", "0"))
-            body = json.loads(self.rfile.read(length) or b"{}")
-
+            if length <= 0 or length > 20000:
+                return self.send_json(400, {"error": "Invalid request size"})
+            body = json.loads(self.rfile.read(length))
             bot_token = os.environ.get("BOT_TOKEN", "")
             supabase_url = os.environ.get("SUPABASE_URL", "").rstrip("/")
             service_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
-
             if not all((bot_token, supabase_url, service_key)):
-                return self.send_json(500, {"error": "Server configuration missing"})
+                return self.send_json(500, {"error": "Server environment is not configured"})
 
-            user = verify_telegram_init_data(
-                body.get("initData", ""), bot_token
-            )
-
+            user = verify_init_data(body.get("initData", ""), bot_token)
             if not user:
                 return self.send_json(401, {"error": "Telegram verification failed"})
 
@@ -86,14 +65,11 @@ class handler(BaseHTTPRequestHandler):
             total = int(body.get("total", -1))
             market = body.get("market")
             level = body.get("level")
-
             if total != 10 or not 0 <= correct <= 10 or score != correct * 10:
                 return self.send_json(400, {"error": "Invalid score"})
-
-            if market not in ("forex", "stocks", "crypto", "mixed"):
+            if market not in ("forex", "stocks", "crypto"):
                 return self.send_json(400, {"error": "Invalid market"})
-
-            if level not in ("Beginner", "Intermediate", "Advanced"):
+            if level not in ("Beginner", "Intermediate", "Mixed"):
                 return self.send_json(400, {"error": "Invalid level"})
 
             row = {
@@ -106,10 +82,9 @@ class handler(BaseHTTPRequestHandler):
                 "market": market,
                 "level": level,
             }
-
-            request = Request(
+            req = Request(
                 f"{supabase_url}/rest/v1/test_results",
-                data=json.dumps(row).encode(),
+                data=json.dumps(row).encode("utf-8"),
                 headers={
                     "apikey": service_key,
                     "Authorization": f"Bearer {service_key}",
@@ -118,40 +93,16 @@ class handler(BaseHTTPRequestHandler):
                 },
                 method="POST",
             )
-
-            with urlopen(request, timeout=12) as response:
+            with urlopen(req, timeout=12) as response:
                 if response.status not in (200, 201, 204):
                     return self.send_json(502, {"error": "Database rejected result"})
-
             self.send_json(200, {"ok": True, "saved": True})
-
-                       except HTTPError as error:
-            details = error.read().decode("utf-8", "replace")
-            print("SUPABASE HTTP ERROR:", error.code, details, flush=True)
-            self.send_json(502, {
-                "error": f"Database HTTP error: {error.code}",
-                "details": details[:1000]
-            })
-        except (URLError, TimeoutError) as error:
-            print("SUPABASE CONNECTION ERROR:", repr(error), flush=True)
-            self.send_json(502, {"error": "Database connection failed"})
-        except Exception as error:
-            print("UNEXPECTED ERROR:", repr(error), flush=True)
-            self.send_json(500, {"error": "Unexpected server error"})
-            try:
-                details = error.read().decode("utf-8", "replace")
-            except Exception:
-                details = str(error)
-            self.send_json(502, {
-                "error": f"Database HTTP error: {error.code}",
-                "details": details[:1000]
-            })
-
+        except HTTPError as exc:
+            self.send_json(502, {"error": f"Database HTTP error: {exc.code}"})
         except (URLError, TimeoutError):
             self.send_json(502, {"error": "Database connection failed"})
-
         except Exception:
             self.send_json(500, {"error": "Unexpected server error"})
 
-    def log_message(self, format, *args):
+    def log_message(self, fmt, *args):
         return
