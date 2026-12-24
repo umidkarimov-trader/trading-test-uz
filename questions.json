@@ -1,3713 +1,1806 @@
 {
-  "project": "Trading Test UZ",
-  "version": 2,
-  "total_questions": 200,
-  "categories": [
-    "Trading asoslari",
-    "Texnik tahlil",
-    "Risk menejment",
-    "Fundamental tahlil",
-    "Trading psixologiyasi",
-    "Amaliy vaziyatlar",
-    "Forex va valyuta juftliklari",
-    "Savdo mexanizmi va xarajatlari",
-    "Stock Market",
-    "Crypto Market",
-    "Hisob-kitob va amaliy vaziyatlar"
-  ],
   "questions": [
     {
-      "id": 1,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Forex bozorida EURUSD juftligidagi EUR nimani anglatadi?",
+      "id": "FOREX-001",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Forex nima?",
       "options": [
-        "Asosiy valyuta",
-        "Kotirovka valyutasi",
-        "Hisob valyutasi",
-        "Broker valyutasi"
+        "Valyutalar ayirboshlanadigan xalqaro bozor",
+        "Valyutalar sotiladigan yagona markaziy birja",
+        "Faqat markaziy banklar savdo qiladigan bozor",
+        "Faqat valyuta fyucherslari sotiladigan birja"
       ],
       "answer": 0,
-      "explanation": "EURUSD juftligida EUR asosiy, USD esa kotirovka valyutasidir.",
+      "explanation": "Forex markazlashmagan xalqaro bozor.",
       "markets": [
-        "forex",
-        "stocks",
-        "crypto"
+        "forex"
       ]
     },
     {
-      "id": 2,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Bid narxi nimani bildiradi?",
+      "id": "FOREX-002",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "EUR/USD juftligida asosiy (base) valyuta qaysi?",
       "options": [
-        "Sotish mumkin bo‘lgan narxni",
-        "Sotib olish mumkin bo‘lgan narxni",
-        "Kunlik yopilish narxini",
-        "Eng yuqori narxni"
-      ],
-      "answer": 0,
-      "explanation": "Bid — treyder aktivni sotishi mumkin bo‘lgan narx; broker kotirovkasida u odatda xarid tomoni narxidir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Ask narxi nimani bildiradi?",
-      "options": [
-        "Treyder sotishi mumkin bo‘lgan narxni",
-        "Kechagi yopilish narxini",
-        "Stop Loss narxini",
-        "Treyder sotib olishi mumkin bo‘lgan narxni"
-      ],
-      "answer": 3,
-      "explanation": "Ask — treyder aktivni sotib olishi mumkin bo‘lgan narx.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Spread nima?",
-      "options": [
-        "Eng katta lot",
-        "Kunlik diapazon",
-        "Bid va Ask orasidagi farq",
-        "Komissiya turi"
-      ],
-      "answer": 2,
-      "explanation": "Spread — Bid va Ask narxlari orasidagi farq; savdo xarajatlaridan biridir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 5,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Pip atamasi nimani anglatadi?",
-      "options": [
-        "Narx o‘zgarishining standart birligini",
-        "Hisobdagi pulni",
-        "Broker komissiyasini",
-        "Savdo sessiyasini"
-      ],
-      "answer": 0,
-      "explanation": "Pip valyuta juftligidagi narx o‘zgarishini o‘lchash uchun ishlatiladigan birlik; ayrim instrumentlarda tick ishlatiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 6,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Leverage (kredit yelkasi) nima?",
-      "options": [
-        "Savdo vaqtini uzaytirish",
-        "Kichik kapital bilan kattaroq nominal pozitsiyani boshqarish imkoniyati",
-        "Foydani kafolatlash",
-        "Spreadni yo‘qotish"
-      ],
-      "answer": 1,
-      "explanation": "Leverage pozitsiya hajmini kapitalga nisbatan kattalashtiradi, shu bilan zarar xavfini ham oshiradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 7,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Margin nima?",
-      "options": [
-        "Broker foydasi",
-        "Kunlik zarar limiti",
-        "Pozitsiyani ochiq ushlab turish uchun talab qilinadigan garov mablag‘i",
-        "Narxlar farqi"
-      ],
-      "answer": 2,
-      "explanation": "Margin — leverage bilan savdo qilishda pozitsiya uchun ajratiladigan garov mablag‘i.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 8,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Market order qanday bajariladi?",
-      "options": [
-        "Mavjud eng yaxshi narxlarda imkon qadar tez",
-        "Faqat belgilangan kelajak narxida",
-        "Faqat bozor yopilganda",
-        "Faqat Stop Loss bilan"
-      ],
-      "answer": 0,
-      "explanation": "Market order joriy mavjud likvidlik bo‘yicha bajariladi; yakuniy narx sirpanishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 9,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Limit orderning asosiy xususiyati qaysi?",
-      "options": [
-        "Har qanday narxda darhol bajariladi",
-        "Faqat zarar yopadi",
-        "Faqat yangilikda ishlaydi",
-        "Belgilangan narx yoki undan yaxshiroq narxda bajarilishni ko‘zlaydi"
-      ],
-      "answer": 3,
-      "explanation": "Limit order belgilangan narx yoki yaxshiroq narxni kutadi; bajarilishi kafolatlanmaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 10,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Stop Loss nima uchun ishlatiladi?",
-      "options": [
-        "Oldindan belgilangan zarar chegarasida pozitsiyani yopishga urinish uchun",
-        "Foydani kafolatlash uchun",
-        "Spreadni kamaytirish uchun",
-        "Leverage oshirish uchun"
-      ],
-      "answer": 0,
-      "explanation": "Stop Loss zarar xavfini cheklashga yordam beradi, ammo gap yoki slippage sabab aniq narxda bajarilishi kafolatlanmaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 11,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Take Profit vazifasi nima?",
-      "options": [
-        "Hisobni to‘ldirish",
-        "Maqsadli foyda darajasida pozitsiyani yopish",
-        "Marginni oshirish",
-        "Trendni aniqlash"
-      ],
-      "answer": 1,
-      "explanation": "Take Profit oldindan belgilangan foyda darajasiga yetganda pozitsiyani yopishga mo‘ljallangan.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 12,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Spot savdo nimani anglatadi?",
-      "options": [
-        "Faqat fyuchers savdosi",
-        "Aktivni joriy bozor shartlarida sotib olish yoki sotish",
-        "Faqat demo hisob",
-        "Faqat leverage bilan savdo"
-      ],
-      "answer": 1,
-      "explanation": "Spot savdoda aktivning o‘zi yoki unga egalik huquqi mahsulot shartlariga muvofiq almashadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 13,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "CFD instrumenti nimaga asoslanadi?",
-      "options": [
-        "Aktivni albatta jismonan yetkazib berishga",
-        "Asosiy aktiv narxi o‘zgarishidagi farq bo‘yicha hisob-kitobga",
-        "Faqat dividend olishga",
-        "Faqat obligatsiya sotib olishga"
-      ],
-      "answer": 1,
-      "explanation": "CFD odatda asosiy aktivni egallamasdan narx farqi bo‘yicha hisob-kitob qilish shartnomasidir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 14,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Likvidlik yuqori bo‘lsa, odatda nima kuzatiladi?",
-      "options": [
-        "Savdoni nisbatan oson bajarish va torroq spread ehtimoli oshadi",
-        "Har doim narx ko‘tariladi",
-        "Zarar bo‘lmaydi",
-        "Volatilnost yo‘qoladi"
-      ],
-      "answer": 0,
-      "explanation": "Yuqori likvidlik ko‘pincha buyurtmalarni bajarishni osonlashtiradi, lekin narx harakatini kafolatlamaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 15,
-      "category": "Trading asoslari",
-      "level": "Beginner",
-      "question": "Volatilnost nimani ifodalaydi?",
-      "options": [
-        "Broker litsenziyasini",
-        "Narx o‘zgarishining tezligi va kattaligini",
-        "Hisob valyutasini",
-        "Faqat savdo hajmini"
-      ],
-      "answer": 1,
-      "explanation": "Volatilnost aktiv narxining ma'lum davrdagi tebranish darajasini ifodalaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 16,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Higher High va Higher Low ketma-ketligi nimani ko‘rsatadi?",
-      "options": [
-        "Pasayuvchi struktura",
-        "Yonlama bozorni aniq tasdiqlaydi",
-        "Ko‘tariluvchi bozor strukturasi",
-        "Likvidlik yo‘qligini"
-      ],
-      "answer": 2,
-      "explanation": "Yuqoriroq maksimum va minimumlar odatda ko‘tariluvchi strukturani ko‘rsatadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 17,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Lower High va Lower Low ketma-ketligi nimani ko‘rsatadi?",
-      "options": [
-        "Ko‘tariluvchi struktura",
-        "Trend yo‘qligini aniq",
-        "Faqat konsolidatsiyani",
-        "Pasayuvchi bozor strukturasi"
-      ],
-      "answer": 3,
-      "explanation": "Pastroq maksimum va minimumlar pasayuvchi strukturaga xos.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 18,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Support darajasi nima?",
-      "options": [
-        "Narx ko‘tarilishini kafolatlaydigan chiziq",
-        "Faqat indikator signali",
-        "Har doim aniq bitta narx",
-        "Talab paydo bo‘lishi mumkin bo‘lgan hudud"
-      ],
-      "answer": 3,
-      "explanation": "Support — xaridorlar faollashishi mumkin bo‘lgan hudud; u buzilmasligi kafolatlanmaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 19,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Resistance darajasi nima?",
-      "options": [
-        "Narx hech qachon o‘tmaydigan chiziq",
-        "Taklif kuchayishi mumkin bo‘lgan hudud",
-        "Faqat Stop Loss",
-        "Savdo hajmi"
-      ],
-      "answer": 1,
-      "explanation": "Resistance — sotuvchilar faollashishi mumkin bo‘lgan hudud, ammo narx uni yorib o‘tishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 20,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Trendline chizishda qaysi tamoyil muhim?",
-      "options": [
-        "Narxning muhim swing nuqtalarini mantiqan bog‘lash",
-        "Istalgan nuqtalarni ulash",
-        "Faqat sham tanalarini ishlatish",
-        "Faqat M1 grafikdan foydalanish"
-      ],
-      "answer": 0,
-      "explanation": "Trendline muhim swing nuqtalariga tayanishi va narx harakatini sun'iy moslashtirmasligi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 21,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Moving Average asosan nimaga yordam beradi?",
-      "options": [
-        "Narx yo‘nalishini silliqlab ko‘rishga",
-        "Kelajak narxini aniq aytishga",
-        "Yangiliklarni oldindan bilishga",
-        "Spreadni hisoblashga"
-      ],
-      "answer": 0,
-      "explanation": "Moving Average tarixiy narxlarni silliqlaydi; u kechikuvchi indikator bo‘lib, kelajakni kafolatlamaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 22,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "RSI odatda qaysi diapazonda o‘lchanadi?",
-      "options": [
-        "0–10",
-        "-100 dan +100 gacha",
-        "1–1000",
-        "0–100"
-      ],
-      "answer": 3,
-      "explanation": "RSI odatda 0 dan 100 gacha bo‘lgan shkalada ko‘rsatiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 23,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "RSI 70 dan yuqori bo‘lishi nimani anglatishi mumkin?",
-      "options": [
-        "Aktiv albatta tushadi",
-        "Trend yo‘qligini",
-        "Savdo yopilganini",
-        "Kuchli xarid momentumini yoki overbought holatini"
-      ],
-      "answer": 3,
-      "explanation": "70 dan yuqori RSI ko‘pincha overbought deb talqin qilinadi, ammo bu avtomatik sell signali emas.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 24,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Shamdonning tanasi nimani ko‘rsatadi?",
-      "options": [
-        "Ochilish va yopilish narxlari orasidagi farqni",
-        "Faqat kunlik maksimumni",
-        "Spreadni",
-        "Savdo komissiyasini"
-      ],
-      "answer": 0,
-      "explanation": "Sham tanasi ochilish va yopilish narxlari orasidagi diapazonni ko‘rsatadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 25,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Shamdonning uzun yuqori soyasi nimani anglatishi mumkin?",
-      "options": [
-        "Yuqori narxlardan rad etilish yoki sotuv bosimini",
-        "Har doim bullish signalni",
-        "Spread nol ekanini",
-        "Trend doim davom etishini"
-      ],
-      "answer": 0,
-      "explanation": "Uzun yuqori soya yuqorida narx rad etilganini ko‘rsatishi mumkin; kontekst muhim.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 26,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Doji shamdonining asosiy belgisi qaysi?",
-      "options": [
-        "Faqat katta yashil tana",
-        "Faqat uzun pastki soya",
-        "Narx o‘zgarmagan kun",
-        "Ochilish va yopilish narxlari bir-biriga yaqin"
-      ],
-      "answer": 3,
-      "explanation": "Doji'da ochilish va yopilish narxlari yaqin bo‘ladi, bu ikkilanishni ifodalashi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 27,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Breakout nima?",
-      "options": [
-        "Narx muhim daraja yoki diapazondan chiqishi",
-        "Narxning har doim qaytishi",
-        "Faqat spread kengayishi",
-        "Pozitsiya hajmini kamaytirish"
-      ],
-      "answer": 0,
-      "explanation": "Breakout — narx muhim hududdan tashqariga chiqishi; haqiqiyligini tasdiqlash uchun kontekst va davomiylik kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 28,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "False breakout qanday holat?",
-      "options": [
-        "Darajadan chiqib, tezda yana uning ichiga qaytish",
-        "Trendning sekinlashishi",
-        "Narxning yangi maksimum qilishi",
-        "Faqat katta hajm"
-      ],
-      "answer": 0,
-      "explanation": "False breakoutda narx darajadan chiqadi, lekin harakatni davom ettira olmay, qaytishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 29,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Market structure break nimani bildiradi?",
-      "options": [
-        "Broker serveri uzilishini",
-        "Muhim swing darajasining buzilishini",
-        "Savdo sessiyasi tugashini",
-        "Spread o‘zgarishini"
-      ],
-      "answer": 1,
-      "explanation": "Struktura buzilishi oldingi swing darajasining olinishi bilan belgilanadi; talqin timeframe va kontekstga bog‘liq.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 30,
-      "category": "Texnik tahlil",
-      "level": "Beginner",
-      "question": "Consolidation nima?",
-      "options": [
-        "Faqat kuchli trend",
-        "Broker komissiyasi",
-        "Yangilik e'loni",
-        "Narxning ma'lum diapazonda yonlama harakati"
-      ],
-      "answer": 3,
-      "explanation": "Consolidation — xaridor va sotuvchilar muvozanatlashgan diapazonli harakat.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 31,
-      "category": "Texnik tahlil",
-      "level": "Intermediate",
-      "question": "Fibonacci retracement ko‘proq nima uchun ishlatiladi?",
-      "options": [
-        "Savdo hajmini hisoblash uchun",
-        "Foiz stavkasini topish uchun",
-        "Ehtimoliy qaytish hududlarini o‘lchash uchun",
-        "Spreadni yo‘qotish uchun"
-      ],
-      "answer": 2,
-      "explanation": "Fibonacci retracement trend ichidagi ehtimoliy pullback darajalarini belgilashda ishlatiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 32,
-      "category": "Texnik tahlil",
-      "level": "Intermediate",
-      "question": "Volume indikatorining asosiy vazifasi nima?",
-      "options": [
-        "Kelajak narxini kafolatlash",
-        "Stop Lossni avtomatik tanlash",
-        "Savdo faolligi yoki hajmi haqida ma'lumot berish",
-        "Foiz stavkasini o‘lchash"
-      ],
-      "answer": 2,
-      "explanation": "Volume savdo faolligini ko‘rsatadi; Forex spotda ko‘pincha broker tick volume taqdim etadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 33,
-      "category": "Texnik tahlil",
-      "level": "Intermediate",
-      "question": "Timeframe nima?",
-      "options": [
-        "Bitta sham qamrab oladigan vaqt oralig‘i",
-        "Broker turi",
-        "Pozitsiya hajmi",
-        "Hisob turi"
-      ],
-      "answer": 0,
-      "explanation": "Timeframe har bir sham yoki bar qamrab oladigan vaqtni bildiradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 34,
-      "category": "Texnik tahlil",
-      "level": "Intermediate",
-      "question": "Multi-timeframe analysis nima?",
-      "options": [
-        "Faqat M1 da savdo qilish",
-        "Bir nechta broker ochish",
-        "Bir vaqtda ko‘p pozitsiya ochish",
-        "Bir nechta timeframe'ni birgalikda tahlil qilish"
-      ],
-      "answer": 3,
-      "explanation": "Yuqori timeframe kontekst, past timeframe esa kirish nuqtasini aniqlashga yordam berishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 35,
-      "category": "Texnik tahlil",
-      "level": "Intermediate",
-      "question": "Indikator signali va narx harakati zid bo‘lsa, nima qilish ma'qul?",
-      "options": [
-        "Indikatorga ko‘r-ko‘rona ishonish",
-        "Lotni oshirish",
-        "Stop Lossni olib tashlash",
-        "Kontekstni qayta baholash va shoshilmaslik"
-      ],
-      "answer": 3,
-      "explanation": "Zid signallar noaniqlikni oshiradi; savdo rejasiga mos kelmasa, savdodan voz kechish ham qaror.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 36,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Hisob $2,000 va bitta savdo riski 1% bo‘lsa, rejalashtirilgan pul riski qancha?",
-      "options": [
-        "$2",
-        "$100",
-        "$200",
-        "$20"
-      ],
-      "answer": 3,
-      "explanation": "$2,000 × 1% = $20.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 37,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Risk/Reward 1:3 nimani anglatadi?",
-      "options": [
-        "1 birlik risk evaziga 3 birlik potensial foyda",
-        "3 birlik risk evaziga 1 birlik foyda",
-        "Uchta savdo ochish",
-        "100% yutuq ehtimoli"
-      ],
-      "answer": 0,
-      "explanation": "1:3 nisbatda rejalashtirilgan foyda riskdan uch baravar katta.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 38,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Risk/Reward 1:2 bo‘lsa, 5 ta savdodan 2 tasi TP, 3 tasi SL bo‘lsa, xarajatlarsiz natija qanday?",
-      "options": [
-        "-1R",
-        "+2R",
-        "+1R",
-        "0R"
-      ],
-      "answer": 2,
-      "explanation": "2 × 2R foyda = 4R; 3 × 1R zarar = 3R; sof natija +1R.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 39,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Pozitsiya hajmini aniqlashda eng muhim omillar qaysilar?",
-      "options": [
-        "Faqat leverage",
-        "Faqat balans",
-        "Risk summasi, Stop Loss masofasi va instrument qiymati",
-        "Faqat timeframe"
-      ],
-      "answer": 2,
-      "explanation": "Pozitsiya hajmi risk byudjeti va Stop Loss masofasiga mos hisoblanishi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 40,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Stop Loss masofasi kengaysa, bir xil pul riskini saqlash uchun lot odatda qanday o‘zgaradi?",
-      "options": [
-        "Kattalashadi",
-        "O‘zgarmaydi",
-        "Kichrayadi",
-        "Cheksiz bo‘ladi"
-      ],
-      "answer": 2,
-      "explanation": "Stop Loss masofasi kengaysa, bir xil pul riskida pozitsiya hajmi kamaytiriladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 41,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Kunlik maksimal zarar limiti nima uchun kerak?",
-      "options": [
-        "Bir kunda ortiqcha risk va hissiy savdoni cheklash uchun",
-        "Zararni cheksiz oshirish uchun",
-        "Foydani kafolatlash uchun",
-        "Spreadni yo‘qotish uchun"
-      ],
-      "answer": 0,
-      "explanation": "Kunlik limit kapitalni va qaror sifatini himoya qilishga yordam beradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 42,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Ketma-ket zararlar bo‘lganda lotni oshirish qanday xavf tug‘diradi?",
-      "options": [
-        "Risk kamayadi",
-        "Yutuq ehtimoli kafolatlanadi",
-        "Drawdown tezlashishi mumkin",
-        "Spread yo‘qoladi"
-      ],
-      "answer": 2,
-      "explanation": "Zarardan keyin lotni oshirish yo‘qotishlarni tez kattalashtirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 43,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Drawdown nima?",
-      "options": [
-        "Bir savdodagi foyda",
-        "Hisobning cho‘qqi qiymatidan pasayishi",
-        "Spread miqdori",
-        "Savdo vaqti"
-      ],
-      "answer": 1,
-      "explanation": "Drawdown hisob kapitalining avvalgi cho‘qqisidan pasayishini o‘lchaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 44,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Diversifikatsiya nimaga xizmat qiladi?",
-      "options": [
-        "Riskni turli aktiv yoki strategiyalar bo‘yicha taqsimlashga",
-        "Barcha riskni yo‘qotishga",
-        "Foydani kafolatlashga",
-        "Har doim ko‘proq leverage olishga"
-      ],
-      "answer": 0,
-      "explanation": "Diversifikatsiya ayrim risklarni taqsimlashi mumkin, lekin umumiy bozor riskini yo‘q qilmaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 45,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Bir-biriga kuchli bog‘liq instrumentlarda bir xil yo‘nalishda pozitsiya ochish nimani oshirishi mumkin?",
-      "options": [
-        "Umumiy portfel riskini",
-        "Foyda kafolatini",
-        "Likvidlikni doim",
-        "Stop Loss aniqligini"
-      ],
-      "answer": 0,
-      "explanation": "Korrelyatsiyalangan pozitsiyalar umumiy ekspozitsiyani kutilganidan yuqori qilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 46,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Slippage nima?",
-      "options": [
-        "Komissiyaning qaytarilishi",
-        "Narxning o‘zgarmasligi",
-        "Buyurtma kutilgan narxdan boshqa narxda bajarilishi",
-        "Hisobni to‘ldirish"
-      ],
-      "answer": 2,
-      "explanation": "Slippage tez bozor yoki past likvidlikda buyurtma kutilgan narxdan farqli bajarilishidir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 47,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "News paytida spread kengayishi nimaga olib kelishi mumkin?",
-      "options": [
-        "Risk yo‘qolishiga",
-        "Savdo xarajatlari va bajarilish xavfi oshishiga",
-        "Har doim foydaga",
-        "Narx to‘xtashiga"
-      ],
-      "answer": 1,
-      "explanation": "Yangiliklarda likvidlik va volatilnost o‘zgarib, spread kengayishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 48,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Riskni 1% dan 3% ga oshirish nimani anglatadi?",
-      "options": [
-        "Foyda uch baravar kafolatlanadi",
-        "Yutuq ehtimoli oshadi",
-        "Komissiya kamayadi",
-        "Har savdodagi rejalashtirilgan zarar uch baravar bo‘lishi mumkin"
-      ],
-      "answer": 3,
-      "explanation": "Boshqa shartlar teng bo‘lsa, risk summasi uch baravar oshadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 49,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Risk menejmentda equity va balance farqi nimada?",
-      "options": [
-        "Balance ochiq pozitsiya natijasini ham hisoblaydi",
-        "Ikkalasi doim teng",
-        "Equity ochiq pozitsiyalarning joriy foyda/zararini ham aks ettiradi",
-        "Equity faqat bonus"
-      ],
-      "answer": 2,
-      "explanation": "Balance yopilgan operatsiyalarni aks ettiradi; equity odatda floating P/L ni ham qo‘shadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 50,
-      "category": "Risk menejment",
-      "level": "Intermediate",
-      "question": "Savdo rejasi bo‘yicha setup mavjud emas. Eng to‘g‘ri qaror qaysi?",
-      "options": [
-        "Majburan savdo ochish",
-        "Lotni oshirish",
-        "Bozorni kutish va savdo qilmaslik",
-        "Tasodifiy yo‘nalish tanlash"
-      ],
-      "answer": 2,
-      "explanation": "Setup yo‘q bo‘lsa, savdo qilmaslik ham intizomli qarordir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 51,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Markaziy bank foiz stavkasini oshirsa, valyutaga qanday ta'sir bo‘lishi mumkin?",
-      "options": [
-        "Valyuta doim qadrsizlanadi",
-        "Hech qanday ta'sir bo‘lmaydi",
-        "Bozor yopiladi",
-        "Valyuta jozibadorligi oshishi mumkin"
-      ],
-      "answer": 3,
-      "explanation": "Yuqoriroq stavkalar valyutani qo‘llab-quvvatlashi mumkin, ammo bozor kutilmalari va boshqa omillar muhim.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 52,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "NFP hisobotida asosan nima o‘lchanadi?",
-      "options": [
-        "AQSH oltin zaxirasi",
-        "Yevropa inflyatsiyasi",
-        "AQSH qishloq xo‘jaligidan tashqari bandlik o‘zgarishi",
-        "Neft ishlab chiqarish"
-      ],
-      "answer": 2,
-      "explanation": "NFP AQSH qishloq xo‘jaligidan tashqari ish o‘rinlari o‘zgarishini ko‘rsatadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 53,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "CPI ko‘rsatkichi nimani o‘lchaydi?",
-      "options": [
-        "Ishsizlikni",
-        "Eksport hajmini",
-        "Iste'mol narxlari inflyatsiyasini",
-        "Foiz stavkasini"
-      ],
-      "answer": 2,
-      "explanation": "Consumer Price Index iste'molchilar to‘laydigan tovar va xizmatlar narxlari o‘zgarishini o‘lchaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 54,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "FOMC nima bilan shug‘ullanadi?",
-      "options": [
-        "OPEK neft kvotalari",
-        "Yevropa futboli",
-        "AQSH Federal Reserve pul-kredit siyosati bo‘yicha qarorlar",
-        "Xitoy bojxona siyosati"
-      ],
-      "answer": 2,
-      "explanation": "FOMC AQSH Federal Reserve tizimining pul-kredit siyosati bo‘yicha asosiy qo‘mitasidir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 55,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "GDP nimani bildiradi?",
-      "options": [
-        "Oylik inflyatsiya",
-        "Yalpi ichki mahsulot",
-        "Ishsizlik darajasi",
-        "Valyuta kursi"
-      ],
-      "answer": 1,
-      "explanation": "GDP mamlakat hududida ishlab chiqarilgan yakuniy tovar va xizmatlar qiymatini o‘lchaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 56,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Markaziy bankning dovish pozitsiyasi odatda nimani anglatadi?",
-      "options": [
-        "Stavkani doim oshirish",
-        "Nisbatan yumshoq pul-kredit siyosatiga moyillik",
-        "Valyutani taqiqlash",
-        "Inflyatsiyani hisoblamaslik"
-      ],
-      "answer": 1,
-      "explanation": "Dovish yondashuv odatda iqtisodiyotni qo‘llab-quvvatlash va stavkalarni pasaytirishga moyillikni anglatadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 57,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Hawkish signal odatda qanday talqin qilinadi?",
-      "options": [
-        "Stavkalarni keskin pasaytirish",
-        "Inflyatsiyaga qarshi qat'iyroq siyosat ehtimoli",
-        "Pul-kredit siyosati yo‘qligi",
-        "Bozor yopilishi"
-      ],
-      "answer": 1,
-      "explanation": "Hawkish signal stavkalarni yuqoriroq saqlash yoki oshirishga moyillikni bildirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 58,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Iqtisodiy ma'lumot kutilganidan yaxshi chiqsa, valyuta nega baribir tushishi mumkin?",
-      "options": [
-        "Bu imkonsiz",
-        "Broker narxni o‘zgartira olmaydi",
-        "Valyuta juftligi ishlamaydi",
-        "Bozor bu natijani oldindan narxga kiritgan yoki boshqa omillar ustun bo‘lgan bo‘lishi mumkin"
-      ],
-      "answer": 3,
-      "explanation": "Bozor faqat raqamga emas, kutilmaga nisbatan farq va kelajak siyosatiga ham reaksiya qiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 59,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Economic calendar nima uchun ishlatiladi?",
-      "options": [
-        "Muhim iqtisodiy e'lonlar vaqtini kuzatish uchun",
-        "Grafik rangini o‘zgartirish uchun",
-        "Lotni avtomatik oshirish uchun",
-        "Hisobni ochish uchun"
-      ],
-      "answer": 0,
-      "explanation": "Iqtisodiy kalendar rejalashtirilgan ma'lumot va markaziy bank voqealarini kuzatishga yordam beradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 60,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Oltin narxiga qaysi omillar ta'sir qilishi mumkin?",
-      "options": [
-        "Real foiz stavkalari, USD, xavfsiz aktivlarga talab",
-        "Faqat hafta kuni",
-        "Faqat bitta indikator",
-        "Faqat broker spreadi"
-      ],
-      "answer": 0,
-      "explanation": "Oltin narxiga real stavkalar, dollar, geosiyosiy xavf va investor talabi kabi omillar ta'sir qiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 61,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "AQSH dollari indeksi (DXY) nimani o‘lchaydi?",
-      "options": [
-        "USD ning tanlangan valyutalar savatiga nisbatan qiymatini",
-        "Oltin narxini",
-        "AQSH aksiyalari sonini",
-        "Neft ishlab chiqarishni"
-      ],
-      "answer": 0,
-      "explanation": "DXY dollarni bir nechta asosiy valyutalarga nisbatan o‘lchaydigan indeksdir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 62,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Markaziy bank bayonoti nima uchun muhim?",
-      "options": [
-        "Faqat tarixiy narxni ko‘rsatadi",
-        "Savdo hajmini kafolatlaydi",
-        "Spreadni belgilaydi",
-        "Kelajakdagi siyosat bo‘yicha yo‘nalish va kutilmalarni berishi mumkin"
-      ],
-      "answer": 3,
-      "explanation": "Bayonotdagi ohang va prognozlar bozor kutilmalarini o‘zgartirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 63,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Ishsizlik darajasi oshishi har doim valyutani zaiflashtiradimi?",
-      "options": [
-        "Ha, har doim",
-        "Faqat oltinni tushiradi",
-        "Yo‘q, kontekst va boshqa ko‘rsatkichlar ham muhim",
-        "Hech qachon ta'sir qilmaydi"
-      ],
-      "answer": 2,
-      "explanation": "Bozor reaksiyasi boshqa bandlik ma'lumotlari, inflyatsiya va markaziy bank siyosatiga ham bog‘liq.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 64,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Geosiyosiy keskinlik kuchaysa, oltinda qanday talab paydo bo‘lishi mumkin?",
-      "options": [
-        "Xavfsiz aktiv sifatida talab oshishi mumkin",
-        "Oltin savdosi to‘xtaydi",
-        "Oltin doim nolga tushadi",
-        "Hech qanday o‘zgarish bo‘lmaydi"
-      ],
-      "answer": 0,
-      "explanation": "Noaniqlik davrida ayrim investorlar oltinni xavfsiz aktiv sifatida ko‘rishi mumkin, lekin bu kafolatlangan reaksiya emas.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 65,
-      "category": "Fundamental tahlil",
-      "level": "Intermediate",
-      "question": "Actual, Forecast va Previous nimani anglatadi?",
-      "options": [
-        "Uchta broker turi",
-        "Haqiqiy natija, prognoz va oldingi natija",
-        "Uchta timeframe",
-        "Uchta order turi"
-      ],
-      "answer": 1,
-      "explanation": "Economic calendar'da Actual — chiqqan natija, Forecast — kutilma, Previous — oldingi ko‘rsatkich.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 66,
-      "category": "Trading psixologiyasi",
-      "level": "Intermediate",
-      "question": "FOMO tradingda nimani anglatadi?",
-      "options": [
-        "Imkoniyatni qo‘ldan boy berish qo‘rquvi bilan shoshilib kirish",
-        "Riskni hisoblash",
-        "Bozorni kutish",
-        "Savdo jurnalini yuritish"
-      ],
-      "answer": 0,
-      "explanation": "FOMO treyderni rejasiz, kechikkan yoki ortiqcha riskli qarorlarga undashi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 67,
-      "category": "Trading psixologiyasi",
-      "level": "Intermediate",
-      "question": "Revenge trading nima?",
-      "options": [
-        "Zarardan keyin uni tez qaytarish maqsadida hissiyot bilan savdo qilish",
-        "Strategiyani test qilish",
-        "Riskni kamaytirish",
-        "Pozitsiyani qisman yopish"
-      ],
-      "answer": 0,
-      "explanation": "Revenge trading ko‘pincha intizom buzilishi va ortiqcha risk bilan kechadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 68,
-      "category": "Trading psixologiyasi",
-      "level": "Intermediate",
-      "question": "Savdo jurnali nima uchun kerak?",
-      "options": [
-        "Faqat foydani ko‘rsatish uchun",
-        "Qarorlar va natijalarni tahlil qilib, xatolarni aniqlash uchun",
-        "Brokerga reklama qilish uchun",
-        "Signal olish uchun"
-      ],
-      "answer": 1,
-      "explanation": "Jurnal strategiya, ijro va psixologik xatti-harakatlarni tahlil qilishga yordam beradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 69,
-      "category": "Trading psixologiyasi",
-      "level": "Intermediate",
-      "question": "Ketma-ket uchta zarar strategiya ishlamasligini isbotlaydimi?",
-      "options": [
-        "Ha, har doim",
-        "Faqat M1 da isbotlaydi",
-        "Zararlar hisoblanmaydi",
-        "Yo‘q, xulosa uchun yetarli statistik namuna kerak"
-      ],
-      "answer": 3,
-      "explanation": "Kichik namuna tasodifiy tebranish bo‘lishi mumkin; strategiya yetarli savdo statistikasi bilan baholanadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 70,
-      "category": "Trading psixologiyasi",
-      "level": "Intermediate",
-      "question": "Rejaga muvofiq Stop Loss bilan yopilgan zarar qanday qaralishi kerak?",
-      "options": [
-        "Intizomli savdoning normal natijalaridan biri",
-        "Har doim xato",
-        "Strategiyani darhol tashlash sababi",
-        "Lotni oshirish signali"
-      ],
-      "answer": 0,
-      "explanation": "To‘g‘ri bajarilgan risk chegarasi zararli savdoni nazorat qilishning bir qismidir.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 71,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Overtrading nima?",
-      "options": [
-        "Faqat uzoq muddat ushlash",
-        "Savdo qilmaslik",
-        "Rejadan ortiqcha yoki keraksiz ko‘p savdo qilish",
-        "Faqat demo hisob"
-      ],
-      "answer": 2,
-      "explanation": "Overtrading komissiya, stress va xatolarni ko‘paytirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 72,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Treyder kuchli hissiyot sezsa, qanday yo‘l tutishi ma'qul?",
-      "options": [
-        "Tanaffus qilib, reja va holatini qayta baholash",
-        "Savdoni majburlash",
-        "Lotni oshirish",
-        "Stop Lossni olib tashlash"
-      ],
-      "answer": 0,
-      "explanation": "Hissiyot qaror sifatini buzayotgan bo‘lsa, tanaffus qilish xavfni kamaytiradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 73,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Intizom nimani anglatadi?",
-      "options": [
-        "Har kuni foyda qilish",
-        "Har bir signalga kirish",
-        "Bozorni taxmin qilish",
-        "Reja va qoidalarga izchil amal qilish"
-      ],
-      "answer": 3,
-      "explanation": "Intizom — natijadan qat'i nazar, oldindan belgilangan jarayonga rioya qilish.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 74,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Sabr tradingda nima uchun muhim?",
-      "options": [
-        "Har qanday zarar pozitsiyasini ushlab turish uchun",
-        "Stop Lossni olib tashlash uchun",
-        "Faqat sifatli setupni kutish va shoshilmaslik uchun",
-        "Ko‘proq savdo qilish uchun"
-      ],
-      "answer": 2,
-      "explanation": "Sabr rejasiz kirishlarni kamaytirib, tanlangan setupni kutishga yordam beradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 75,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Yutuqli savdodan keyin haddan tashqari ishonch paydo bo‘lsa, qanday xavf bor?",
-      "options": [
-        "Spread kamayishi",
-        "Riskni asossiz oshirish",
-        "Strategiya kafolatlanishi",
-        "Bozor yopilishi"
-      ],
-      "answer": 1,
-      "explanation": "Overconfidence keyingi savdolarda qoidalardan chetga chiqishga olib kelishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 76,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Trading natijasini faqat pul bilan baholash nega yetarli emas?",
-      "options": [
-        "Pul natijasi hech qachon muhim emas",
-        "Jarayon sifati, risk va qoidalarga rioya ham muhim",
-        "Faqat indikator kerak",
-        "Foyda doim tasodif"
-      ],
-      "answer": 1,
-      "explanation": "Qisqa muddatli foyda yaxshi qaror bo‘lmagan savdodan ham kelishi mumkin; jarayonni ham baholash kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 77,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Treyderning shaxsiy charchog‘i savdoga qanday ta'sir qilishi mumkin?",
-      "options": [
-        "Har doim foydani oshiradi",
-        "Spreadni toraytiradi",
-        "Bozor yo‘nalishini o‘zgartiradi",
-        "Diqqat va qaror sifatini pasaytirishi mumkin"
-      ],
-      "answer": 3,
-      "explanation": "Charchoq diqqat, sabr va impuls nazoratiga salbiy ta'sir qilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 78,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Strategiya qoidalarini tez-tez o‘zgartirish qanday muammo tug‘diradi?",
-      "options": [
-        "Natijalarni taqqoslash va tizimni baholash qiyinlashadi",
-        "Risk doim kamayadi",
-        "Foyda kafolatlanadi",
-        "Bozor aniqroq bo‘ladi"
-      ],
-      "answer": 0,
-      "explanation": "Doimiy o‘zgarishlar statistikani buzadi va qaysi omil natijaga ta'sir qilganini aniqlashni qiyinlashtiradi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 79,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Savdo qilmaslik qachon to‘g‘ri qaror bo‘lishi mumkin?",
-      "options": [
-        "Har doim noto‘g‘ri",
-        "Faqat zarar bo‘lganda",
-        "Faqat dam olish kunlari",
-        "Setup yo‘q yoki risk shartlari mos kelmasa"
-      ],
-      "answer": 3,
-      "explanation": "Savdo qilmaslik ham kapital va intizomni himoya qiluvchi qaror bo‘lishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 80,
-      "category": "Trading psixologiyasi",
-      "level": "Advanced",
-      "question": "Maqsadni jarayon bilan bog‘lashga qaysi misol mos?",
-      "options": [
-        "Bugun 5% foyda qilish",
-        "Zararni albatta qaytarish",
-        "Har kuni savdo ochish",
-        "Har bir savdoda riskni oldindan belgilash va qoidalarga amal qilish"
-      ],
-      "answer": 3,
-      "explanation": "Jarayon maqsadi treyder nazorat qila oladigan harakatlarga qaratiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 81,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Narx resistance ustiga chiqdi, ammo sham yopilishidan oldin daraja ostiga qaytdi. Qanday ehtimol bor?",
-      "options": [
-        "Tasdiqlangan breakout",
-        "False breakout",
-        "Har doim trend almashdi",
-        "Spread yo‘qoldi"
-      ],
-      "answer": 1,
-      "explanation": "Bu false breakout bo‘lishi mumkin; keyingi narx harakati va kontekst bilan tasdiqlash kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 82,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Hisob $5,000. Reja bo‘yicha risk 0.5%. Maksimal rejalashtirilgan pul riski qancha?",
-      "options": [
-        "$5",
-        "$50",
-        "$25",
-        "$250"
-      ],
-      "answer": 2,
-      "explanation": "$5,000 × 0.5% = $25.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 83,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Savdo tizimida win rate 40%, o‘rtacha yutuq 2R, o‘rtacha zarar 1R. Xarajatlarsiz expectancy qancha?",
-      "options": [
-        "-0.2R",
-        "+0.2R",
-        "+0.8R",
-        "0R"
-      ],
-      "answer": 1,
-      "explanation": "Expectancy = 0.4×2R − 0.6×1R = +0.2R har savdoga.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 84,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Bir xil setup bo‘yicha 100 ta savdo backtest qilingan. Keyingi qadamda nimaga e'tibor berish kerak?",
-      "options": [
-        "Faqat eng yaxshi savdolarni tanlash",
-        "Riskni darhol oshirish",
-        "Out-of-sample yoki forward test va real ijro xarajatlarini baholash",
-        "Natijani kafolat deb olish"
-      ],
-      "answer": 2,
-      "explanation": "Backtest tarixiy ma'lumotga moslashib qolishi mumkin; mustaqil va forward sinov muhim.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 85,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Backtestda look-ahead bias nima?",
-      "options": [
-        "Kelajakdagi ma'lumotdan qaror paytida foydalanib yuborish",
-        "Spreadni hisoblash",
-        "Stop Loss qo‘yish",
-        "Savdoni demo qilish"
-      ],
-      "answer": 0,
-      "explanation": "Look-ahead bias strategiyaga o‘sha paytda mavjud bo‘lmagan ma'lumotni kiritadi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 86,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Strategiya 60% win rate va 1:1 Risk/Reward ko‘rsatmoqda. Komissiya va slippage bo‘lmasa, expectancy qancha?",
-      "options": [
-        "-0.2R",
-        "+0.6R",
-        "0R",
-        "+0.2R"
-      ],
-      "answer": 3,
-      "explanation": "0.6×1R − 0.4×1R = +0.2R har savdoga.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 87,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Narx sizning pozitsiyangizga qarshi keskin gap bilan ochildi. Stop Loss qaysi narxda bajarilishi mumkin?",
-      "options": [
-        "Har doim belgilangan narxda",
-        "Faqat ochilish narxida",
-        "Hech qachon bajarilmaydi",
-        "Keyingi mavjud narxda, slippage bilan"
-      ],
-      "answer": 3,
-      "explanation": "Gap paytida stop buyurtma belgilangan narxda bajarilmasligi, keyingi mavjud narxda bajarilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 88,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Bir vaqtning o‘zida XAUUSD va USDCHF pozitsiyalari ochiq. Umumiy riskni baholashda nima qilish kerak?",
-      "options": [
-        "Faqat eng katta lotni hisoblash",
-        "Korrelyatsiyani doim nol deb olish",
-        "Har birini alohida ko‘rib, korrelyatsiya va umumiy USD ekspozitsiyasini ham hisobga olish",
-        "Faqat foydali pozitsiyani hisoblash"
-      ],
-      "answer": 2,
-      "explanation": "Instrumentlar o‘rtasidagi bog‘liqlik umumiy portfel riskini o‘zgartirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 89,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Yuqori timeframe ko‘tariluvchi, past timeframe pasayuvchi trendda. Qanday yondashuv to‘g‘riroq?",
-      "options": [
-        "Darhol sell ochish",
-        "Timeframe kontekstini aniqlab, setup qoidalariga mos kelishini kutish",
-        "Darhol buy ochish",
-        "Timeframe'larni e'tiborsiz qoldirish"
-      ],
-      "answer": 1,
-      "explanation": "Past timeframe harakati yuqori timeframe ichidagi pullback bo‘lishi mumkin; reja va tasdiq zarur.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 90,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "NFP e'lonidan oldin spread keskin kengaydi. Bu nimani anglatishi mumkin?",
-      "options": [
-        "Bozor xavfsiz bo‘lib qoldi",
-        "Stop Loss kafolatlandi",
-        "Likvidlik sharoiti yomonlashgan va ijro xarajati oshgan bo‘lishi mumkin",
-        "Narx endi o‘zgarmaydi"
-      ],
-      "answer": 2,
-      "explanation": "Yangilik oldidan likvidlik pasayishi va noaniqlik spreadni kengaytirishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 91,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Pozitsiya foydada, lekin savdo rejasi bo‘yicha TP hali yetmagan. Qanday qaror kerak?",
-      "options": [
-        "Oldindan belgilangan boshqaruv qoidalariga amal qilish",
-        "Faqat qo‘rquv sabab pozitsiyani yopish",
-        "Stop Lossni olib tashlash",
-        "Lotni ikki baravar qilish"
-      ],
-      "answer": 0,
-      "explanation": "Pozitsiyani boshqarish avvaldan belgilangan qoidalarga asoslanishi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 92,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Savdo setupi mavjud, lekin Stop Loss joyi mantiqan aniqlanmayapti. Nima qilish kerak?",
-      "options": [
-        "Stop Loss qo‘ymasdan kirish",
-        "Tasodifiy SL qo‘yish",
-        "Riskni yashirish",
-        "Savdoni o'tkazib yuborish yoki setupni qayta baholash"
-      ],
-      "answer": 3,
-      "explanation": "Aniq invalidatsiya nuqtasi bo‘lmasa, pozitsiya riskini hisoblash qiyin; savdoni o'tkazib yuborish ma'qul bo‘lishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 93,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Strategiya foydali, ammo maksimal drawdown treyderning belgilangan chegarasidan yuqori. Nima qilish kerak?",
-      "options": [
-        "Drawdownni e'tiborsiz qoldirish",
-        "Leverage oshirish",
-        "Faqat foydali savdolarni ko‘rsatish",
-        "Risk, pozitsiya hajmi va strategiya mosligini qayta baholash"
-      ],
-      "answer": 3,
-      "explanation": "Strategiya foydasi bilan birga drawdown ham treyderning risk bardoshiga mos bo‘lishi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 94,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Demo hisobda natija yaxshi, real hisobda esa ijro yomon. Qaysi omillarni tekshirish kerak?",
-      "options": [
-        "Faqat indikator rangi",
-        "Spread, slippage, komissiya, likvidlik va psixologik farq",
-        "Faqat grafik foni",
-        "Faqat hisob nomi"
-      ],
-      "answer": 1,
-      "explanation": "Demo va real muhitdagi ijro shartlari hamda psixologiya farq qilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 95,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder 10 ta savdoda 7 ta yutuq qildi, lekin umumiy natija manfiy. Eng ehtimoliy izoh?",
-      "options": [
-        "Win rate 70% bo‘lsa zarar imkonsiz",
-        "Yutuqli savdolarning o‘rtacha foydasi zararli savdolardan kichik",
-        "Broker foydani o‘chirgan",
-        "Risk/Reward ahamiyatsiz"
-      ],
-      "answer": 1,
-      "explanation": "Win rate yuqori bo‘lishi yetarli emas; o‘rtacha yutuq va zarar hajmi ham muhim.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 96,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Narx muhim darajani katta sham bilan yorib o‘tdi. Kirishdan oldin qaysi savol muhim?",
-      "options": [
-        "Qancha tez lotni oshirish mumkin?",
-        "Breakout qaysi timeframe va kontekstda tasdiqlangan, risk qayerda invalidatsiya bo‘ladi?",
-        "Stop Loss kerakmi?",
-        "Foyda kafolatlanganmi?"
-      ],
-      "answer": 1,
-      "explanation": "Kuchli shamning o‘zi yetarli emas; kontekst, tasdiq va risk nuqtasi aniqlanishi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 97,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Bir kunda belgilangan maksimal zarar limitiga yetdingiz. Keyingi to‘g‘ri qadam?",
-      "options": [
-        "Zararni qaytarish uchun yana savdo qilish",
-        "Lotni oshirish",
-        "Stop Lossni olib tashlash",
-        "Yangi savdoni to‘xtatish va kunlik limitga rioya qilish"
-      ],
-      "answer": 3,
-      "explanation": "Kunlik limitga yetgach savdoni to‘xtatish rejaning bir qismi bo‘lishi kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 98,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Strategiya faqat bitta instrument va bitta timeframe'da foyda ko‘rsatdi. Uni boshqa bozorlarga ko‘chirish mumkinmi?",
-      "options": [
-        "Ha, natija hamma joyda bir xil",
-        "Faqat lotni o‘zgartirish kifoya",
-        "Backtest shart emas",
-        "Yo‘q, boshqa instrument va timeframe'da alohida tekshirish kerak"
-      ],
-      "answer": 3,
-      "explanation": "Bozor xususiyatlari farq qiladi; strategiyani yangi instrument yoki timeframe'da qayta sinash zarur.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 99,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder statistikada faqat foydali savdolarni qayd etsa, qanday muammo yuzaga keladi?",
-      "options": [
-        "Win rate aniq bo‘ladi",
-        "Drawdown kamayadi",
-        "Natija noto‘g‘ri va biryoqlama baholanadi",
-        "Strategiya isbotlanadi"
-      ],
-      "answer": 2,
-      "explanation": "Barcha savdolar, jumladan zararlar ham qayd etilmasa, tahlil ishonchsiz bo‘ladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 100,
-      "category": "Amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Trading tizimining barqarorligini baholash uchun qaysi yondashuv ma'qul?",
-      "options": [
-        "Bitta katta foydali savdoga qarash",
-        "Faqat win rate'ni ko‘rish",
-        "Faqat eng yaxshi oy natijasini tanlash",
-        "Yetarli namuna, turli bozor sharoitlari, xarajatlar va risk ko‘rsatkichlarini birga tahlil qilish"
-      ],
-      "answer": 3,
-      "explanation": "Barqarorlikni baholash uchun ko‘p savdo, turli sharoit va riskga moslashtirilgan ko‘rsatkichlar kerak.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 101,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD juftligida qaysi valyuta base currency hisoblanadi?",
-      "options": [
-        "USD",
-        "GBP",
         "EUR",
-        "JPY"
-      ],
-      "answer": 2,
-      "explanation": "Juftlikdagi birinchi valyuta base currency, ikkinchisi quote currency hisoblanadi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 102,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Quyidagilardan qaysi biri major valyuta juftligi?",
-      "options": [
-        "EURGBP",
-        "AUDNZD",
-        "GBPUSD",
-        "CHFJPY"
-      ],
-      "answer": 2,
-      "explanation": "Major juftliklar odatda USD va yirik iqtisodiyotlar valyutalaridan tuziladi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 103,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Quyidagilardan qaysi biri cross pair hisoblanadi?",
-      "options": [
-        "EURUSD",
-        "EURGBP",
-        "USDJPY",
-        "GBPUSD"
-      ],
-      "answer": 1,
-      "explanation": "Cross pair tarkibida USD bo‘lmaydi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 104,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "USDJPY juftligida quote currency qaysi?",
-      "options": [
         "USD",
-        "JPY",
-        "EUR",
-        "GBP"
-      ],
-      "answer": 1,
-      "explanation": "USDJPY juftligida USD asosiy, JPY esa kotirovka valyutasidir.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 105,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.1000 dan 1.1010 ga ko‘tarilsa, standart pip hisobida qancha o‘zgarish bo‘ladi?",
-      "options": [
-        "1 pip",
-        "100 pip",
-        "10 pip",
-        "0.1 pip"
-      ],
-      "answer": 2,
-      "explanation": "EURUSD uchun odatda 1 pip = 0.0001; 0.0010 o‘zgarish 10 pip.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 106,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.10000 kotirovkasidagi oxirgi beshinchi raqam odatda nimani bildiradi?",
-      "options": [
-        "10 pip",
-        "1 pip",
-        "Pointning 100 baravari",
-        "Pipette (pipning o‘ndan biri)"
-      ],
-      "answer": 3,
-      "explanation": "5 xonali kotirovkada beshinchi kasr xonasi odatda pipetteni bildiradi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 107,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Point atamasi platformalarda nimani anglatadi?",
-      "options": [
-        "Har doim 1 pipni",
-        "Komissiya miqdorini",
-        "Lot hajmini",
-        "Narxning eng kichik ko‘rsatiladigan o‘zgarish birligini"
-      ],
-      "answer": 3,
-      "explanation": "Point qiymati instrument va broker kotirovka aniqligiga bog‘liq; har doim pipga teng emas.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 108,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Quyidagilardan qaysi biri exotic juftlikka misol bo‘la oladi?",
-      "options": [
-        "EURUSD",
-        "GBPUSD",
-        "USDTRY",
-        "USDJPY"
-      ],
-      "answer": 2,
-      "explanation": "Exotic juftliklarda odatda rivojlanayotgan bozor valyutasi qatnashadi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 109,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "AUDUSD juftligida AUD nimani bildiradi?",
-      "options": [
-        "Avstraliya dollari",
-        "AQSH dollari",
-        "Yevro",
-        "Kanada dollari"
+        "Ikkalasi ham",
+        "Broker hisobi valyutasi"
       ],
       "answer": 0,
-      "explanation": "AUD — Avstraliya dollarining xalqaro valyuta kodi.",
+      "explanation": "Birinchi yozilgan valyuta asosiy.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 110,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD sotib olinsa, treyder nimani kutmoqda?",
+      "id": "FOREX-003",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "EUR/USD 1,1000 nimani anglatadi?",
       "options": [
-        "EUR zaiflashishi va USD kuchayishini",
-        "Faqat spread kamayishini",
-        "Foiz stavkalari o‘zgarmasligini",
-        "EUR kuchayishi yoki USD zaiflashishini"
-      ],
-      "answer": 3,
-      "explanation": "EURUSD xaridi — EURni sotib olish va USDni sotish ekspozitsiyasidir.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 111,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.08450 dan 1.08700 ga ko‘tarildi. Harakat necha pip?",
-      "options": [
-        "2.5 pip",
-        "250 pip",
-        "0.25 pip",
-        "25 pip"
-      ],
-      "answer": 3,
-      "explanation": "Farq 0.00250; 0.0001 ga bo‘lsak 25 pip chiqadi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 112,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "USDJPY 150.20 dan 150.65 ga ko‘tarildi. Standart pip (0.01) bo‘yicha harakat qancha?",
-      "options": [
-        "4.5 pip",
-        "450 pip",
-        "0.45 pip",
-        "45 pip"
-      ],
-      "answer": 3,
-      "explanation": "JPY juftliklarida odatda 1 pip = 0.01; farq 0.45, ya’ni 45 pip.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 113,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Agar EURUSD 1.2000 bo‘lsa, 1 EUR necha USD turadi?",
-      "options": [
-        "1.00 USD",
-        "0.20 USD",
-        "120 USD",
-        "1.20 USD"
-      ],
-      "answer": 3,
-      "explanation": "EURUSD kursi bir yevroning AQSH dollaridagi qiymatini ko‘rsatadi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 114,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURGBP kursi pasaysa, boshqa shartlar o‘zgarmasa, bu nimani anglatadi?",
-      "options": [
-        "EUR GBP ga nisbatan kuchaygan",
-        "Ikkala valyuta ham yo‘qolgan",
-        "EUR GBP ga nisbatan zaiflashgan",
-        "Spread nolga tushgan"
-      ],
-      "answer": 2,
-      "explanation": "EURGBP pasayishi bir yevro uchun kamroq funt berilishini bildiradi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 115,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Quyidagi juftliklardan qaysi biri USD qatnashmaydigan cross juftlik?",
-      "options": [
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD",
-        "AUDCAD"
-      ],
-      "answer": 3,
-      "explanation": "AUDCAD tarkibida USD yo‘q.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 116,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.1050/1.1052 kotirovkasida spread qancha?",
-      "options": [
-        "0.2 pip",
-        "2 pip",
-        "20 pip",
-        "1 pip"
-      ],
-      "answer": 1,
-      "explanation": "Farq 0.0002; EURUSD da bu 2 pip.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 117,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Agar treyder GBPUSD sotayotgan bo‘lsa, u qaysi valyutani sotib oladi?",
-      "options": [
-        "GBP",
-        "USD",
-        "EUR",
-        "JPY"
-      ],
-      "answer": 1,
-      "explanation": "GBPUSD sell — GBPni sotish va USDni sotib olish ekspozitsiyasidir.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 118,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Valyuta juftligidagi quote currency nimani ko‘rsatadi?",
-      "options": [
-        "Broker hisobining turini",
-        "Savdo sessiyasini",
-        "Bir birlik base currency narxi qaysi valyutada ifodalanganini",
-        "Pozitsiya hajmini"
-      ],
-      "answer": 2,
-      "explanation": "Quote currency base currency narxini ifodalash uchun ishlatiladi.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 119,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.0900 dan 1.0800 ga tushdi. Bu necha pip pasayish?",
-      "options": [
-        "100 pip",
-        "10 pip",
-        "1,000 pip",
-        "0.1 pip"
+        "1 yevro 1,10 dollar turadi",
+        "1 dollar 1,10 yevro turadi",
+        "10 yevro 1,10 dollar turadi",
+        "1,10 yevro 1,10 dollar turadi"
       ],
       "answer": 0,
-      "explanation": "0.0100 / 0.0001 = 100 pip.",
+      "explanation": "Narx 1 birlik asosiy valyutaga nisbatan.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 120,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Qaysi holat spread kengayishiga sabab bo‘lishi mumkin?",
+      "id": "FOREX-004",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "EUR/USD ko‘tarilsa nima bo‘ladi?",
       "options": [
-        "Bozor doimiy ravishda tinch bo‘lishi",
-        "Muhim yangilik paytida likvidlik kamayishi",
-        "Savdo hajmi har doim yuqori bo‘lishi",
-        "Narx o‘zgarmasligi"
+        "Yevro dollarga nisbatan kuchayadi",
+        "Dollar yevroga nisbatan kuchayadi",
+        "Ikkala valyuta barcha valyutalarga nisbatan kuchayadi",
+        "Yevro barcha valyutalarga nisbatan kuchayadi"
       ],
-      "answer": 1,
-      "explanation": "Yangiliklar va past likvidlik paytida kotirovkalar orasidagi farq kengayishi mumkin.",
+      "answer": 0,
+      "explanation": "Juftlik faqat ikki valyutani solishtiradi.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 121,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.10000/1.10018 ko‘rsatilgan. Spread necha pip?",
+      "id": "FOREX-005",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Kursimizdagi EUR/USD hisoblash qoidasida 1 kurs pipi qancha?",
       "options": [
-        "0.18 pip",
-        "18 pip",
-        "0.018 pip",
-        "1.8 pip"
+        "0,00001",
+        "0,001",
+        "0,0001",
+        "0,01"
       ],
-      "answer": 3,
-      "explanation": "0.00018 farq 1.8 pipga teng.",
+      "answer": 0,
+      "explanation": "Ushbu kurs qoidasida 0,00001 = 1 kurs pipi. Eslatma: xalqaro Forex terminologiyasida bu pipette, standart pip esa odatda 0,0001 deb ataladi.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 122,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD bo‘yicha 0.5 lot pozitsiyada 20 pip harakatning taxminiy qiymati (USD hisobli standart kontrakt, pip $10/lot) qancha?",
+      "id": "FOREX-006",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "USD/JPY da 1 pip odatda qancha?",
       "options": [
-        "$10",
-        "$100",
-        "$50",
-        "$200"
+        "0,01",
+        "0,001",
+        "0,0001",
+        "0,1"
       ],
-      "answer": 1,
-      "explanation": "0.5 lotda pip qiymati taxminan $5; 20 pip × $5 = $100.",
+      "answer": 0,
+      "explanation": "Iyena juftliklarida 2-xona.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 123,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "USDJPY kursi 150.00 bo‘lsa, 1 standart lot (100,000 USD) pozitsiyaning JPYdagi nominal qiymati qancha?",
+      "id": "FOREX-007",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "1 standart lot necha birlik?",
       "options": [
-        "1,500,000 JPY",
-        "150,000 JPY",
-        "15,000,000 JPY",
-        "100,000 JPY"
+        "100 000",
+        "10 000",
+        "1 000 000",
+        "1 000"
       ],
-      "answer": 2,
-      "explanation": "100,000 USD × 150 JPY/USD = 15,000,000 JPY.",
+      "answer": 0,
+      "explanation": "Standart lot: 100 000 asosiy valyuta.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 124,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "EURUSD 1.1000 dan 1.1025 ga ko‘tarildi. 0.2 lot long pozitsiyada taxminiy yalpi foyda qancha (pip qiymati $10/lot)?",
+      "id": "FOREX-008",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "0,1 lot necha birlik?",
       "options": [
-        "$5",
-        "$50",
-        "$25",
-        "$100"
+        "10 000",
+        "1 000",
+        "100 000",
+        "100"
       ],
-      "answer": 1,
-      "explanation": "25 pip × $10 × 0.2 lot = $50, xarajatlar hisobga olinmagan.",
+      "answer": 0,
+      "explanation": "100 000 × 0,1.",
       "markets": [
         "forex"
       ]
     },
     {
-      "id": 125,
-      "category": "Forex va valyuta juftliklari",
-      "level": "Beginner",
-      "question": "Qaysi fikr major, cross va exotic juftliklar haqida to‘g‘ri?",
-      "options": [
-        "Har bir cross juftlikda USD bo‘ladi",
-        "Tasnif juftlik tarkibi va bozor xususiyatlariga bog‘liq",
-        "Exotic juftliklar doim eng likvid bo‘ladi",
-        "Major juftliklarda hech qachon spread bo‘lmaydi"
-      ],
-      "answer": 1,
-      "explanation": "Major odatda USD bilan yirik valyutalar; cross USDsiz; exotic rivojlanayotgan bozor valyutasini o‘z ichiga olishi mumkin.",
-      "markets": [
-        "forex"
-      ]
-    },
-    {
-      "id": 126,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Beginner",
-      "question": "Bid narxi odatda treyder uchun nimani anglatadi?",
-      "options": [
-        "Aktivni sotib olishi mumkin bo‘lgan narxni",
-        "Kunlik eng yuqori narxni",
-        "Broker komissiyasini",
-        "Aktivni sotishi mumkin bo‘lgan narxni"
-      ],
-      "answer": 3,
-      "explanation": "Bid — treyder sotishi mumkin bo‘lgan kotirovka tomoni.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 127,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Beginner",
-      "question": "Ask narxi odatda nimani anglatadi?",
-      "options": [
-        "Aktivni sotishi mumkin bo‘lgan narxni",
-        "Kecha yopilish narxini",
-        "Stop Loss narxini",
-        "Aktivni sotib olishi mumkin bo‘lgan narxni"
-      ],
-      "answer": 3,
-      "explanation": "Ask — treyder sotib olishi mumkin bo‘lgan kotirovka tomoni.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 128,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Beginner",
-      "question": "Spread qanday hisoblanadi?",
-      "options": [
-        "Ask minus Bid",
-        "Bid minus kunlik minimum",
-        "Lot × leverage",
-        "Foyda minus zarar"
-      ],
-      "answer": 0,
-      "explanation": "Spread — Ask va Bid o‘rtasidagi farq.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 129,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Beginner",
-      "question": "Broker komissiyasi nima?",
-      "options": [
-        "Har doim spread bilan bir xil",
-        "Faqat foyda bo‘lganda to‘lanadigan soliq",
-        "Stop Loss masofasi",
-        "Bitim yoki hajm uchun olinishi mumkin bo‘lgan xizmat haqi"
-      ],
-      "answer": 3,
-      "explanation": "Komissiya broker tarifiga ko‘ra alohida olinishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 130,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Beginner",
-      "question": "Swap odatda nimaga bog‘liq?",
-      "options": [
-        "Faqat grafik rangiga",
-        "Pozitsiyani tun davomida ushlab turish va instrument shartlariga",
-        "Savdo tugmasi rangiga",
-        "Faqat treyder yoshiga"
-      ],
-      "answer": 1,
-      "explanation": "Swap/financing overnight pozitsiya uchun qo‘llanishi mumkin; miqdor va yo‘nalish shartlarga bog‘liq.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 131,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Slippage nima?",
-      "options": [
-        "Spreadning doim nol bo‘lishi",
-        "Hisobga pul tushishi",
-        "Buyurtma kutilgan narxdan boshqa narxda bajarilishi",
-        "Grafikda indikator kechikishi"
-      ],
-      "answer": 2,
-      "explanation": "Slippage tez bozor yoki likvidlik sharoitida yuz berishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 132,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Market orderning asosiy xususiyati qaysi?",
-      "options": [
-        "Faqat belgilangan narxda bajariladi",
-        "Mavjud narxlarda tez bajarilishga intiladi, aniq narx kafolatlanmaydi",
-        "Hech qachon slippage bo‘lmaydi",
-        "Faqat bozor yopilganda ishlaydi"
-      ],
-      "answer": 1,
-      "explanation": "Market order ijro tezligini ko‘zlaydi, ammo yakuniy narx farq qilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 133,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Limit order bo‘yicha qaysi fikr to‘g‘ri?",
-      "options": [
-        "Har doim darhol bajariladi",
-        "Faqat zarar yopadi",
-        "Belgilangan narx yoki yaxshiroq narxda bajarilishi ko‘zlanadi, ammo bajarilishi kafolatlanmaydi",
-        "Narxni kafolatlaydi"
-      ],
-      "answer": 2,
-      "explanation": "Limit order narx shartini belgilaydi, lekin bozor unga yetmasa bajarilmasligi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 134,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Likvidlik yuqori bo‘lsa, odatda nima kuzatilishi mumkin?",
-      "options": [
-        "Katta buyurtmalarni narxga kamroq ta’sir bilan bajarish osonlashadi",
-        "Har qanday savdo foydali bo‘ladi",
-        "Spread doim nol bo‘ladi",
-        "Narx hech qachon o‘zgarmaydi"
-      ],
-      "answer": 0,
-      "explanation": "Yuqori likvidlik odatda buyurtmalarni bajarishni yengillashtiradi, lekin riskni yo‘q qilmaydi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 135,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Nega yangilik e’lonida Stop Loss rejalashtirilgan narxdan yomonroq bajarilishi mumkin?",
-      "options": [
-        "Chunki Stop Loss foydani kafolatlaydi",
-        "Chunki spread doim manfiy",
-        "Gap va slippage sabab",
-        "Chunki bozor yopiq bo‘ladi"
-      ],
-      "answer": 2,
-      "explanation": "Keskin harakatda keyingi mavjud narx rejalashtirilgan narxdan uzoq bo‘lishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 136,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Bid 1.25000, Ask 1.25024. EURUSD/GBPUSD kabi 4 xonali pip konvensiyasida spread qancha?",
-      "options": [
-        "0.24 pip",
-        "24 pip",
-        "2.4 pip",
-        "0.024 pip"
-      ],
-      "answer": 2,
-      "explanation": "0.00024 / 0.0001 = 2.4 pip.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 137,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Treyder 1 lot savdoda $7 round-turn komissiya va 1.2 pip spread to‘laydi. Pip qiymati $10 bo‘lsa, taxminiy umumiy xarajat qancha?",
-      "options": [
-        "$19",
-        "$7",
-        "$12",
-        "$17"
-      ],
-      "answer": 0,
-      "explanation": "1.2 pip × $10 = $12; $12 + $7 = $19.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 138,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Past likvidlikda market order yuborilganda eng muhim xavflardan biri qaysi?",
-      "options": [
-        "Bir nechta narx darajasida bajarilish va slippage",
-        "Har doim eng yaxshi narxda kafolatli bajarilish",
-        "Komissiyaning avtomatik yo‘qolishi",
-        "Leverage bekor bo‘lishi"
-      ],
-      "answer": 0,
-      "explanation": "Order book chuqurligi kam bo‘lsa, buyurtma bir nechta narxda bajarilishi mumkin.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 139,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Spread 0.8 pipdan 3.5 pipga kengaydi. 1 standart lotda pip qiymati $10 bo‘lsa, kirish xarajati taxminan qancha oshdi?",
-      "options": [
-        "$27",
-        "$8",
-        "$35",
-        "$3.5"
-      ],
-      "answer": 0,
-      "explanation": "Spread 2.7 pipga oshdi; 2.7 × $10 = $27.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 140,
-      "category": "Savdo mexanizmi va xarajatlari",
-      "level": "Intermediate",
-      "question": "Execution policy va broker shartlarini tekshirishning eng to‘g‘ri sababi nima?",
-      "options": [
-        "Foydani kafolatlash",
-        "Buyurtmalar qanday bajarilishi, narx manbai va xarajatlarni tushunish",
-        "Bozor yo‘nalishini oldindan bilish",
-        "Zararni butunlay yo‘qotish"
-      ],
-      "answer": 1,
-      "explanation": "Ijro modeli, likvidlik va xarajatlar real natijaga ta’sir qiladi.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 141,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Aksiya nimani ifodalaydi?",
-      "options": [
-        "Bankdan olingan kreditni",
-        "Valyuta juftligini",
-        "Kompaniyadagi ulushga egalikni",
-        "Kripto hamyon parolini"
-      ],
-      "answer": 2,
-      "explanation": "Oddiy aksiya kompaniyaning ulushini ifodalaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 142,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Dividend nima?",
-      "options": [
-        "Kompaniya foydasining aksiyadorlarga taqsimlanishi mumkin bo‘lgan qismi",
-        "Aksiya sotib olish komissiyasi",
-        "Har bir aksiyaning kafolatlangan foizi",
-        "Birja ish vaqti"
-      ],
-      "answer": 0,
-      "explanation": "Dividend e’lon qilinishi va miqdori kompaniya qaroriga bog‘liq, kafolatlanmaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 143,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "IPO nimani anglatadi?",
-      "options": [
-        "Aksiyani majburiy qaytarib sotib olish",
-        "Kompaniyaning bankrotligi",
-        "Kompaniyaning aksiyalarini ilk bor ommaviy taklif qilishi",
-        "Dividend to‘lovi"
-      ],
-      "answer": 2,
-      "explanation": "IPO — kompaniya aksiyalarining ommaviy bozorga ilk taklifi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 144,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "ETF nima?",
-      "options": [
-        "Faqat bitta kompaniya obligatsiyasi",
-        "Birjada savdo qilinadigan investitsiya fondi",
-        "Valyuta ayirboshlash shoxobchasi",
-        "Kripto mining qurilmasi"
-      ],
-      "answer": 1,
-      "explanation": "ETF fondi aktivlar savatini kuzatishi mumkin va birjada aksiya kabi savdo qilinadi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 145,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Stock index nimani o‘lchashga xizmat qiladi?",
-      "options": [
-        "Bitta treyderning balansini",
-        "Broker komissiyasini",
-        "Tanlangan aksiyalar guruhi yoki bozor segmenti ko‘rsatkichini",
-        "Valyuta rezervini"
-      ],
-      "answer": 2,
-      "explanation": "Indeks tanlangan kompaniyalar yoki bozor segmenti harakatini umumlashtiradi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 146,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Bull market odatda nimani anglatadi?",
-      "options": [
-        "Narxlar faqat pasayishini",
-        "Narxlar uzoqroq davrda ko‘tarilish tendensiyasini",
-        "Bozor savdosi to‘xtashini",
-        "Dividend bekor bo‘lishini"
-      ],
-      "answer": 1,
-      "explanation": "Bull market ko‘tarilish kayfiyati va tendensiyasini ifodalaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 147,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Bear market odatda nimani anglatadi?",
-      "options": [
-        "Har kuni narx oshishini",
-        "Narxlarning sezilarli va davomli pasayish davrini",
-        "Birja yopilishini",
-        "Faqat dividend to‘lanishini"
-      ],
-      "answer": 1,
-      "explanation": "Bear market pasayish bozorini ifodalaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 148,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Market capitalization qanday hisoblanadi?",
-      "options": [
-        "Aksiya narxi × muomaladagi aksiyalar soni",
-        "Daromad − xarajat",
-        "Dividend × foiz stavkasi",
-        "Aktivlar ÷ qarzlar"
-      ],
-      "answer": 0,
-      "explanation": "Bozor kapitalizatsiyasi narxni muomaladagi aksiyalar soniga ko‘paytirish orqali hisoblanadi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 149,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Kompaniya 1:2 stock split e’lon qildi. Odatda nima sodir bo‘ladi?",
-      "options": [
-        "Aksiyalar soni ikki baravar, har bir aksiyaning nazariy narxi yarmiga o‘zgaradi",
-        "Kompaniya qiymati avtomatik ikki baravar oshadi",
-        "Aksiyador ulushini yo‘qotadi",
-        "Dividend doim ikki baravar oshadi"
-      ],
-      "answer": 0,
-      "explanation": "Split aksiyalar soni va birlik narxini mutanosib o‘zgartiradi; umumiy qiymat nazariy jihatdan o‘zgarmaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 150,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "P/E ratio nimani taqqoslaydi?",
-      "options": [
-        "Aksiya narxini kunlik hajm bilan",
-        "Qarz miqdorini naqd pul bilan",
-        "Aksiya narxini har bir aksiyaga to‘g‘ri keladigan foyda bilan",
-        "Dividendni inflyatsiya bilan"
-      ],
-      "answer": 2,
-      "explanation": "P/E = Price / Earnings per Share.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 151,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "EPS nimani anglatadi?",
-      "options": [
-        "Birjadagi savdo sessiyasini",
-        "Har bir aksiyaga to‘g‘ri keladigan foydani",
-        "Aksiyaning eng yuqori narxini",
-        "Kompaniya qarz foizini"
-      ],
-      "answer": 1,
-      "explanation": "EPS — kompaniya foydasining har bir aksiyaga nisbati.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 152,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Ex-dividend date nima uchun muhim?",
-      "options": [
-        "Aksiya birjadan butunlay chiqariladi",
-        "IPO boshlanadi",
-        "Kompaniya aksiyalarni split qiladi",
-        "Shu sanadan boshlab sotib olgan investor odatda yaqin dividendni olish huquqiga ega bo‘lmaydi"
-      ],
-      "answer": 3,
-      "explanation": "Ex-dividend date dividend olish huquqini aniqlashda muhim sana.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 153,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Limit buy order qanday ishlaydi?",
-      "options": [
-        "Belgilangan narx yoki undan past narxda sotib olishni ko‘zlaydi",
-        "Har qanday narxda darhol sotib oladi",
-        "Faqat short pozitsiyani yopadi",
-        "Dividendni avtomatik oladi"
-      ],
-      "answer": 0,
-      "explanation": "Buy limit maksimal xarid narxini belgilaydi; bajarilishi kafolatlanmaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 154,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Diversifikatsiya nima uchun qo‘llanadi?",
-      "options": [
-        "Foydani kafolatlash uchun",
-        "Faqat bitta aksiyaga sarmoya kiritish uchun",
-        "Komissiyani har doim yo‘qotish uchun",
-        "Kapitalni turli aktivlar yoki sektorlar bo‘yicha taqsimlab, konsentratsiya riskini kamaytirish uchun"
-      ],
-      "answer": 3,
-      "explanation": "Diversifikatsiya ayrim risklarni kamaytirishi mumkin, ammo bozor riskini yo‘q qilmaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 155,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Obligatsiya aksiyadan asosiy jihatdan nimasi bilan farq qiladi?",
-      "options": [
-        "Ikkalasi ham kompaniya egaligini beradi",
-        "Obligatsiya odatda qarz instrumenti, aksiya esa egalik ulushidir",
-        "Aksiya har doim foiz to‘laydi",
-        "Obligatsiya narxi o‘zgarmaydi"
-      ],
-      "answer": 1,
-      "explanation": "Obligatsiya emitentga berilgan qarz majburiyatini ifodalaydi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 156,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Kompaniya aksiyasi $50, muomaladagi aksiyalar 20 mln. Market cap qancha?",
-      "options": [
-        "$1 mlrd",
-        "$100 mln",
-        "$10 mlrd",
-        "$500 mln"
-      ],
-      "answer": 0,
-      "explanation": "$50 × 20,000,000 = $1,000,000,000.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 157,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Aksiya $80, EPS $4. P/E koeffitsienti qancha?",
-      "options": [
-        "16",
-        "4",
-        "20",
-        "84"
-      ],
-      "answer": 2,
-      "explanation": "P/E = 80 / 4 = 20.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 158,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Kompaniya foydasi oshdi, ammo aksiyasi tushdi. Bunga qaysi sabab mos kelishi mumkin?",
-      "options": [
-        "Aksiya foyda bilan hech qachon tushmaydi",
-        "Birja narxni faqat dividendga qarab belgilaydi",
-        "Bozor natijani oldindan kutgan yoki kelajak prognozi yomonlashgan",
-        "Bu texnik jihatdan imkonsiz"
-      ],
-      "answer": 2,
-      "explanation": "Narx faqat e’lon qilingan natijaga emas, kutilmalar va kelajak prognoziga ham javob beradi.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 159,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "ETF NAV nima?",
-      "options": [
-        "Fond aktivlarining sof qiymatining bir ulushga to‘g‘ri keladigan qiymati",
-        "ETFning kunlik savdo soni",
-        "Birja komissiyasining turi",
-        "Faqat fond dividend daromadi"
-      ],
-      "answer": 0,
-      "explanation": "NAV — aktivlar qiymatidan majburiyatlarni ayirib, ulushlar soniga bo‘lingan qiymat.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 160,
-      "category": "Stock Market",
-      "level": "Intermediate",
-      "question": "Aksiya bo‘yicha short selling qanday ishlaydi?",
-      "options": [
-        "Aksiyani dividend uchun uzoq saqlash",
-        "Qarzga olingan aksiyani sotib, keyin qayta sotib olib qaytarishga urinish",
-        "Faqat IPOda qatnashish",
-        "Aksiyani split qilish"
-      ],
-      "answer": 1,
-      "explanation": "Short sotuvda narx tushishidan foyda ko‘zlanadi, lekin zarar nazariy jihatdan cheklanmagan bo‘lishi mumkin.",
-      "markets": [
-        "stocks"
-      ]
-    },
-    {
-      "id": 161,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Blockchain nima?",
-      "options": [
-        "Tranzaksiyalar yozuvini tarmoqqa taqsimlangan tarzda saqlaydigan ma’lumotlar tuzilmasi",
-        "Faqat kripto birja ilovasi",
-        "Aksiya turi",
-        "Forex brokerining serveri"
-      ],
-      "answer": 0,
-      "explanation": "Blockchain yozuvlarni bloklar zanjiri va tarmoq ishtirokchilari orqali yuritadi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 162,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Bitcoin maksimal taklifining keng tanilgan chegarasi qancha?",
-      "options": [
-        "100 million BTC",
-        "21 million BTC",
-        "1 million BTC",
-        "Cheklanmagan"
-      ],
-      "answer": 1,
-      "explanation": "Bitcoin protokolida maksimal taklif 21 million BTC sifatida belgilangan.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 163,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Altcoin atamasi odatda nimani anglatadi?",
-      "options": [
-        "Faqat dollar bilan ta’minlangan tokenlarni",
-        "Birja aksiyalarini",
-        "Bitcoin’dan boshqa kriptoaktivlarni",
-        "Mining uskunasini"
-      ],
-      "answer": 2,
-      "explanation": "Altcoin odatda Bitcoin’dan boshqa kriptoaktivlarga nisbatan ishlatiladi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 164,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Stablecoinning maqsadi nima?",
-      "options": [
-        "Har kuni keskin o‘sish",
-        "Muayyan valyuta yoki aktivga nisbatan qiymat barqarorligini saqlashga intilish",
-        "Faqat anonim tranzaksiya",
-        "Bitcoin qazib olish"
-      ],
-      "answer": 1,
-      "explanation": "Stablecoin qiymati odatda dollar kabi aktivga bog‘lanadi, ammo peg kafolatlanmaydi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 165,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Crypto wallet nimani saqlash yoki boshqarishga xizmat qiladi?",
-      "options": [
-        "Faqat naqd pulni",
-        "Birja aksiyalarining sertifikatini",
-        "Kriptoaktivlarga egalikni tasdiqlovchi private key va manzillarni boshqarish",
-        "Forex leverage’ni"
-      ],
-      "answer": 2,
-      "explanation": "Wallet odatda private keylarni boshqaradi; aktivlar blockchain’da qayd etiladi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 166,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Private key nima uchun maxfiy saqlanishi kerak?",
-      "options": [
-        "U aktivlarni boshqarish huquqini berishi mumkin",
-        "U faqat profil rasmi uchun kerak",
-        "U hamma bilan bo‘lishilishi shart",
-        "U blockchain narxini belgilaydi"
-      ],
-      "answer": 0,
-      "explanation": "Private keyni qo‘lga kiritgan shaxs mablag‘ni boshqarishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 167,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Crypto exchange nima?",
-      "options": [
-        "Faqat blok yaratadigan qurilma",
-        "Markaziy bank",
-        "Aksiya dividendi",
-        "Kriptoaktivlarni sotib olish va sotish platformasi"
-      ],
-      "answer": 3,
-      "explanation": "Exchange foydalanuvchilarga kriptoaktivlar savdosini taqdim etadi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 168,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Market cap kriptoda odatda qanday hisoblanadi?",
-      "options": [
-        "Narx × maksimal leverage",
-        "24 soatlik hajm ÷ narx",
-        "Joriy narx × muomaladagi taklif",
-        "Komissiya × tranzaksiya soni"
-      ],
-      "answer": 2,
-      "explanation": "Market cap ko‘pincha narx va circulating supply ko‘paytmasidir.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 169,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Circulating supply nimani bildiradi?",
-      "options": [
-        "Kelajakda chiqarilishi mumkin bo‘lgan barcha tokenlarni",
-        "Hozir muomalada mavjud deb hisoblanadigan tokenlar miqdorini",
-        "Bir kunda savdo qilingan tokenlarni",
-        "Faqat yo‘qolgan tokenlarni"
-      ],
-      "answer": 1,
-      "explanation": "Circulating supply muomaladagi taklifni anglatadi; metodologiya manbaga qarab farq qilishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 170,
-      "category": "Crypto Market",
-      "level": "Intermediate",
-      "question": "Proof of Work tarmog‘ida minerlar nima qiladi?",
-      "options": [
-        "Aksiyalar dividendini taqsimlaydi",
-        "Stablecoin pegini kafolatlaydi",
-        "Hisoblash ishini bajarib blok qo‘shish va tarmoqni himoyalash jarayonida qatnashadi",
-        "Birja orderlarini bekor qiladi"
-      ],
-      "answer": 2,
-      "explanation": "Proof of Work konsensusida hisoblash resurslari orqali bloklar tasdiqlanadi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 171,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "DeFi atamasi nimani anglatadi?",
-      "options": [
-        "Faqat markaziy bank tizimi",
-        "Aksiya indekslari",
-        "Forex sessiyasi",
-        "Blockchain asosida markazlashmagan moliyaviy xizmatlar"
-      ],
-      "answer": 3,
-      "explanation": "DeFi smart-kontraktlar orqali moliyaviy xizmatlarni taklif qilishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 172,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Smart contract nima?",
-      "options": [
-        "Kripto birjasidagi mijoz shartnomasi qog‘ozi",
-        "Private key nusxasi",
-        "Oldindan yozilgan shartlar bajarilganda blockchain’da ishlaydigan dastur",
-        "Mining qurilmasi"
-      ],
-      "answer": 2,
-      "explanation": "Smart contract kodlangan qoidalarni tarmoqda bajaradi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 173,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Token va coin o‘rtasidagi keng tarqalgan farq qaysi?",
-      "options": [
-        "Coin o‘z blockchain’iga ega bo‘lishi, token esa boshqa tarmoqda chiqarilishi mumkin",
-        "Token doim qimmatroq",
-        "Coin faqat stablecoin bo‘ladi",
-        "Ular har doim aynan bir narsa"
-      ],
-      "answer": 0,
-      "explanation": "Bu amaliy tasnif keng qo‘llanadi, ammo termin ishlatilishi loyihalarga qarab farqlanishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 174,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "24 soatlik trading volume nimani ko‘rsatadi?",
-      "options": [
-        "Loyihaning jami foydasini",
-        "Tokenlar maksimal sonini",
-        "Belgilangan davrda savdo qilingan aktiv miqdori yoki qiymatini",
-        "Walletlar sonini"
-      ],
-      "answer": 2,
-      "explanation": "Volume savdo faolligini o‘lchashga yordam beradi; manbalar hisoblash usulida farq qilishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 175,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Cold walletning asosiy afzalligi nimada?",
-      "options": [
-        "Har qanday narx o‘zgarishini oldindan bilish",
-        "Tranzaksiya komissiyasini nol qilish",
-        "Token taklifini oshirish",
-        "Private keylarni internetdan uzilgan muhitda saqlash imkoniyati"
-      ],
-      "answer": 3,
-      "explanation": "Offline saqlash ayrim onlayn hujumlar xavfini kamaytiradi, ammo jismoniy va zaxira xavflari qoladi.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 176,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Token unlock hodisasi narxga qanday ta’sir qilishi mumkin?",
-      "options": [
-        "Narx albatta ko‘tariladi",
-        "Muomalaga yangi tokenlar chiqishi sotuv bosimini oshirishi mumkin",
-        "Supply doim kamayadi",
-        "Blockchain to‘xtaydi"
-      ],
-      "answer": 1,
-      "explanation": "Unlock’dan keyin taklif oshishi mumkin, ammo narx reaksiyasi talab va kutilmalarga ham bog‘liq.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 177,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Fully Diluted Valuation (FDV) odatda nimani baholaydi?",
-      "options": [
-        "Faqat 24 soatlik volume’ni",
-        "Mining xarajatini",
-        "Birja komissiyasini",
-        "Joriy narxni maksimal yoki to‘liq suyultirilgan token taklifiga ko‘paytirishni"
-      ],
-      "answer": 3,
-      "explanation": "FDV tokenning to‘liq taklifiga asoslangan nazariy baholash ko‘rsatkichidir.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 178,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "Stablecoin peg’i 1 USD dan pastga tushsa, bu nimani ko‘rsatishi mumkin?",
-      "options": [
-        "Stablecoin avtomatik ravishda xavfsizroq bo‘lganini",
-        "Token supply nol bo‘lganini",
-        "Blockchain yangilanganini",
-        "Peg bosimi yoki bozorga ishonch pasayganini"
-      ],
-      "answer": 3,
-      "explanation": "Depeg likvidlik, rezerv yoki ishonch muammolarini aks ettirishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 179,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "51% attack xavfi PoW tarmog‘ida nimaga taalluqli?",
-      "options": [
-        "Barcha wallet parollarini avtomatik bilish",
-        "Hash quvvatining ko‘pchiligini nazorat qilish orqali ayrim tranzaksiya tarixiga ta’sir o‘tkazish xavfi",
-        "Token narxini doim oshirish",
-        "Stablecoinni fiatga aylantirish"
-      ],
-      "answer": 1,
-      "explanation": "Hash quvvatining ko‘pchiligini egallash ayrim qayta tashkil etish yoki double-spend xavflarini tug‘dirishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 180,
-      "category": "Crypto Market",
-      "level": "Advanced",
-      "question": "On-chain va off-chain tranzaksiya o‘rtasidagi farq qaysi?",
-      "options": [
-        "Off-chain doim noqonuniy",
-        "On-chain faqat Bitcoin’da ishlaydi",
-        "On-chain tarmoqda qayd etiladi; off-chain esa blockchain’dan tashqarida hisob-kitob qilinishi mumkin",
-        "Ikkalasi ham har doim bir xil komissiyaga ega"
-      ],
-      "answer": 2,
-      "explanation": "On-chain tranzaksiya tarmoqda tasdiqlanadi; off-chain yozuvlar tashqi tizimda yuritilishi mumkin.",
-      "markets": [
-        "crypto"
-      ]
-    },
-    {
-      "id": 181,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Hisobingizda $1,000 bor. 1% risk qancha pulga teng?",
+      "id": "FOREX-009",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Kursimizdagi qoida bo‘yicha EUR/USD 1 lot uchun 1 kurs pipi qiymati taxminan qancha (USD hisobida)?",
       "options": [
         "$1",
-        "$100",
         "$10",
-        "$1,000"
-      ],
-      "answer": 2,
-      "explanation": "$1,000 × 1% = $10.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 182,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "$2,000 hisobda 0.5% risk qancha?",
-      "options": [
-        "$5",
-        "$20",
         "$100",
-        "$10"
-      ],
-      "answer": 3,
-      "explanation": "$2,000 × 0.5% = $10.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 183,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Agar savdo 1R foyda bilan yopilsa, bu nimani anglatadi?",
-      "options": [
-        "Rejalashtirilgan risk miqdoriga teng foyda",
-        "Hisob 1% o‘sdi degani har doim",
-        "1 pip foyda",
-        "Zarar ikki baravar bo‘ldi"
+        "$0,10"
       ],
       "answer": 0,
-      "explanation": "1R — savdoda oldindan belgilangan risk birligiga teng natija.",
+      "explanation": "1 lot = 100 000 EUR. 1 kurs pipi = 0,00001; 100 000 × 0,00001 = 1 USD. Bu kursdagi maxsus pip atamasi uchun.",
       "markets": [
-        "forex",
-        "stocks",
-        "crypto"
+        "forex"
       ]
     },
     {
-      "id": 184,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder 4 ta savdodan 3 tasida foyda qildi. Win rate qancha?",
+      "id": "FOREX-010",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Kursimizdagi qoida bo‘yicha EUR/USD da 0,05 lot bilan 20 kurs pipi foyda olinsa, xarajatlarsiz foyda qancha?",
       "options": [
-        "75%",
+        "$1",
+        "$10",
+        "$100",
+        "$5"
+      ],
+      "answer": 0,
+      "explanation": "1 lotda 1 kurs pipi taxminan $1; 0,05 lotda $0,05. $0,05 × 20 = $1.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-011",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Spread nima?",
+      "options": [
+        "Ask va bid narxlari farqi",
+        "Ochilish va yopilish narxlari farqi",
+        "Kun maksimumi va minimumi farqi",
+        "Ikki juftlik narxlari farqi"
+      ],
+      "answer": 0,
+      "explanation": "Bu savdoning asosiy xarajatlaridan.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-012",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Buy (long) pozitsiya odatda qaysi narxda ochiladi?",
+      "options": [
+        "Ask",
+        "Bid",
+        "Ask va bid o‘rtachasi",
+        "Oxirgi yopilish"
+      ],
+      "answer": 0,
+      "explanation": "Ask bilan ochilib, bid bilan yopiladi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-013",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Swap nima?",
+      "options": [
+        "Pozitsiyani tunga qoldirish foizi",
+        "Pozitsiyani ochish spredi",
+        "Lot uchun olinadigan komissiya",
+        "Order bajarilgandagi narx siljishi"
+      ],
+      "answer": 0,
+      "explanation": "Swap musbat yoki manfiy bo‘ladi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-014",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Slippage nima?",
+      "options": [
+        "Kutilgan va bajarilgan narx farqi",
+        "Bid va ask narxlari farqi",
+        "Ochiq va yopiq foyda farqi",
+        "Balans va equity farqi"
+      ],
+      "answer": 0,
+      "explanation": "Ko‘pincha tez bozorda yuz beradi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-015",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Leverage (kredit yelkasi) nimaga imkon beradi?",
+      "options": [
+        "Mavjud kapitalga nisbatan kattaroq pozitsiya ochishga",
+        "G‘alaba ehtimolini avtomatik oshirishga",
+        "Zararni kafolatli cheklashga",
+        "Broker komissiyasini yo‘qotishga"
+      ],
+      "answer": 0,
+      "explanation": "Leverage kichikroq marja bilan kattaroq nominal pozitsiyani boshqarish imkonini beradi. U foydani ham, zararni ham kafolatli oshirmaydi; natija pozitsiya hajmi va narx harakatiga bog‘liq.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-016",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Leverage nimani oshiradi?",
+      "options": [
+        "Foydani ham, zararni ham",
+        "Faqat mumkin bo‘lgan foydani",
+        "G‘alaba ehtimolini",
+        "Hisobdagi o‘z pulingizni"
+      ],
+      "answer": 0,
+      "explanation": "U pozitsiya hajmini kattalashtiradi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-017",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Equity nima?",
+      "options": [
+        "Balans plyus ochiq foyda yoki zarar",
+        "Balans minus band qilingan marja",
+        "Faqat yopilgan savdolar natijasi",
+        "Band marja plyus bo‘sh leverage"
+      ],
+      "answer": 0,
+      "explanation": "Equity hisobning hozirgi qiymati.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-018",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "beginner",
+      "question": "Free margin qanday hisoblanadi?",
+      "options": [
+        "Equity − band marja",
+        "Balans − band marja",
+        "Equity + band marja",
+        "Balans − ochiq zarar"
+      ],
+      "answer": 0,
+      "explanation": "Yangi savdoga qolgan mablag‘.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-019",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Equity $500, band marja $250. Margin level?",
+      "options": [
+        "200%",
+        "50%",
+        "100%",
+        "250%"
+      ],
+      "answer": 0,
+      "explanation": "500 ÷ 250 × 100%.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-020",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Stop-out nima?",
+      "options": [
+        "Marja yetmaganda pozitsiya majburan yopilishi",
+        "Stop-loss narxiga yetganda savdo yopilishi",
+        "Marja haqida faqat ogohlantirish berilishi",
+        "Kunlik savdoning vaqtincha to‘xtashi"
+      ],
+      "answer": 0,
+      "explanation": "Chegara brokerga bog‘liq.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-021",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Narxdan yuqorida sotib olish orderi qaysi?",
+      "options": [
+        "Buy stop",
+        "Buy limit",
+        "Sell stop",
+        "Sell limit"
+      ],
+      "answer": 0,
+      "explanation": "Yorib o‘tishga kirishda ishlatiladi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-022",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Narxdan yuqorida sotish orderi qaysi?",
+      "options": [
+        "Sell limit",
+        "Sell stop",
+        "Buy stop",
+        "Buy limit"
+      ],
+      "answer": 0,
+      "explanation": "Qimmatroqdan sotish uchun.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-023",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Qaysi juftlik kross hisoblanadi?",
+      "options": [
+        "EUR/GBP",
+        "EUR/USD",
+        "GBP/USD",
+        "USD/CHF"
+      ],
+      "answer": 0,
+      "explanation": "Krossda USD bo‘lmaydi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-024",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "XAU/USD nima?",
+      "options": [
+        "Oltinning dollardagi narxi",
+        "Kumushning dollardagi narxi",
+        "Platinaning dollardagi narxi",
+        "Dollar indeksining narxi"
+      ],
+      "answer": 0,
+      "explanation": "XAU oltin kodi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-025",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Qaysi sessiyalar kesishuvida likvidlik odatda eng yuqori?",
+      "options": [
+        "London va Nyu-York",
+        "Tokio va London",
+        "Sidney va Tokio",
+        "Nyu-York va Sidney"
+      ],
+      "answer": 0,
+      "explanation": "Ikki yirik markaz bir vaqtda ishlaydi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-026",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "NFP nima?",
+      "options": [
+        "AQShda qishloq xo‘jaligidan tashqari ish o‘rinlari",
+        "AQShda iste’mol narxlari o‘zgarishi",
+        "AQSh yalpi ichki mahsuloti hajmi",
+        "AQSh markaziy banki foiz qarori"
+      ],
+      "answer": 0,
+      "explanation": "Odatda oyning birinchi juma kuni chiqadi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-027",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Markaziy bank foiz stavkasini kutilganidan yuqori oshirsa, valyuta qanday harakat qilishi mumkin?",
+      "options": [
+        "Kuchayishi mumkin, ammo bozor kutganlari va bayonot ham muhim",
+        "Har doim kuchayadi",
+        "Har doim zaiflashadi",
+        "Albatta o‘zgarmaydi"
+      ],
+      "answer": 0,
+      "explanation": "Foiz stavkasi kutilganidan yuqori bo‘lsa, valyutaga talab ortishi mumkin. Ammo bozor buni oldindan narxga kiritgan bo‘lishi, bayonot yoki kelajak prognozi reaksiyani o‘zgartirishi mumkin.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-028",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "CPI nimani o‘lchaydi?",
+      "options": [
+        "Iste’mol narxlari inflyatsiyasini",
+        "Ishlab chiqaruvchi narxlarini",
+        "Ishsizlik darajasini",
+        "Iqtisodiy o‘sish sur’atini"
+      ],
+      "answer": 0,
+      "explanation": "CPI: iste’mol narxlari indeksi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-029",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Ikki juftlik kuchli musbat korrelyatsiyada bo‘lib, ikkalasini buy qilsangiz?",
+      "options": [
+        "Risk bir yo‘nalishda ko‘payadi",
+        "Risk deyarli to‘liq yopiladi",
+        "Risk ikki marta kamayadi",
+        "Risk faqat spredga teng bo‘ladi"
+      ],
+      "answer": 0,
+      "explanation": "Bu yashirin katta pozitsiya.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-030",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "$2000 hisob, risk 1%, stop 20 pip, EUR/USD. Lot?",
+      "options": [
+        "0,10",
+        "0,01",
+        "0,20",
+        "1,00"
+      ],
+      "answer": 0,
+      "explanation": "$20 ÷ (20 × $10).",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-031",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Risk 1:3 da zararsizlik win rate?",
+      "options": [
         "25%",
-        "50%",
-        "80%"
-      ],
-      "answer": 0,
-      "explanation": "3 / 4 × 100 = 75%.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 185,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Narx $50 dan $55 ga ko‘tarildi. Foizli o‘sish qancha?",
-      "options": [
-        "5%",
-        "15%",
-        "20%",
-        "10%"
-      ],
-      "answer": 3,
-      "explanation": "($55 − $50) / $50 × 100 = 10%.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 186,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Agar risk $20 va potensial foyda $40 bo‘lsa, Risk/Reward nisbati qanday?",
-      "options": [
-        "2:1",
-        "1:2",
-        "1:1",
-        "1:4"
-      ],
-      "answer": 1,
-      "explanation": "$20 riskka $40 foyda — 1:2 risk/reward.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 187,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "$5,000 hisobda 0.8% risk qancha?",
-      "options": [
-        "$4",
-        "$40",
-        "$80",
-        "$400"
-      ],
-      "answer": 1,
-      "explanation": "$5,000 × 0.008 = $40.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 188,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder 10 savdoda 6 ta yutuq, 4 ta zarar qildi. Win rate qancha?",
-      "options": [
-        "40%",
-        "60%",
-        "50%",
-        "70%"
-      ],
-      "answer": 1,
-      "explanation": "6 / 10 × 100 = 60%.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 189,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "5 ta savdoning natijalari +2R, -1R, +1R, -1R, +1R. Jami natija qancha?",
-      "options": [
-        "+1R",
-        "+3R",
-        "+2R",
-        "0R"
-      ],
-      "answer": 2,
-      "explanation": "2 − 1 + 1 − 1 + 1 = +2R.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 190,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Hisob $10,000 dan $9,500 ga tushdi. Drawdown necha foiz?",
-      "options": [
-        "5%",
-        "0.5%",
-        "10%",
-        "50%"
-      ],
-      "answer": 0,
-      "explanation": "$500 / $10,000 × 100 = 5%.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 191,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Agar 1 lotda pip qiymati $10 bo‘lsa, 0.3 lotda 15 pip foyda qancha?",
-      "options": [
-        "$15",
-        "$45",
-        "$30",
-        "$150"
-      ],
-      "answer": 1,
-      "explanation": "$10 × 0.3 × 15 = $45.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 192,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Savdo rejasida maksimal kunlik zarar limiti 2% bo‘lsa, $3,000 hisobda limit qancha?",
-      "options": [
-        "$30",
-        "$6",
-        "$600",
-        "$60"
-      ],
-      "answer": 3,
-      "explanation": "$3,000 × 2% = $60.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 193,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder 1:3 R/R bilan $25 risk qildi. Rejalashtirilgan foyda qancha?",
-      "options": [
-        "$25",
-        "$50",
-        "$100",
-        "$75"
-      ],
-      "answer": 3,
-      "explanation": "$25 × 3 = $75.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 194,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Bir xil risk bilan 4 ta ketma-ket 1R zarar bo‘ldi. Jami natija?",
-      "options": [
-        "-1R",
-        "-4R",
-        "+4R",
-        "-3R"
-      ],
-      "answer": 1,
-      "explanation": "Har bir zarar -1R; jami -4R.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 195,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Win rate 45%, o‘rtacha yutuq 2R, o‘rtacha zarar 1R. Xarajatlarsiz expectancy qancha?",
-      "options": [
-        "+0.35R",
-        "+0.10R",
-        "-0.35R",
-        "+0.45R"
-      ],
-      "answer": 0,
-      "explanation": "0.45×2 − 0.55×1 = +0.35R.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 196,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Hisob $10,000. Risk 1%, stop masofasi 50 pip, pip qiymati $10/lot. Taxminiy lot hajmi qancha?",
-      "options": [
-        "0.2 lot",
-        "1 lot",
-        "0.02 lot",
-        "2 lot"
-      ],
-      "answer": 0,
-      "explanation": "Risk $100; 50 pip × $10 = $500 per lot; $100/$500 = 0.2 lot.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 197,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Hisob $8,000 dan $7,200 ga tushdi. Drawdown qancha?",
-      "options": [
-        "8%",
-        "10%",
-        "12.5%",
+        "33%",
+        "30%",
         "20%"
       ],
-      "answer": 1,
-      "explanation": "$800 / $8,000 = 10%.",
+      "answer": 0,
+      "explanation": "1 ÷ (1+3), xarajatlarsiz.",
       "markets": [
-        "forex",
-        "stocks",
-        "crypto"
+        "forex"
       ]
     },
     {
-      "id": 198,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Strategiyada 40% win rate, yutuq 3R, zarar 1R. Expectancy qancha?",
+      "id": "FOREX-032",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Demo va real savdoning eng katta farqi ko‘pincha nimada?",
       "options": [
-        "+0.2R",
-        "-0.2R",
-        "+1.2R",
-        "+0.6R"
-      ],
-      "answer": 3,
-      "explanation": "0.4×3 − 0.6×1 = +0.6R.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 199,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Treyder bir savdoda 2% yo‘qotdi, keyingi savdoda qolgan kapitalining 2% ini yo‘qotdi. Boshlang‘ich kapitalga nisbatan jami pasayish taxminan qancha?",
-      "options": [
-        "4.00%",
-        "2.00%",
-        "3.96%",
-        "4.40%"
-      ],
-      "answer": 2,
-      "explanation": "Ketma-ket foizli yo‘qotishlar: 1 − 0.98×0.98 = 3.96%.",
-      "markets": [
-        "forex",
-        "stocks",
-        "crypto"
-      ]
-    },
-    {
-      "id": 200,
-      "category": "Hisob-kitob va amaliy vaziyatlar",
-      "level": "Advanced",
-      "question": "Bir strategiyada 100 savdo natijasi +30R, jami risk birliklarida yo‘qotish -20R. Net natija?",
-      "options": [
-        "+10R",
-        "+50R",
-        "-10R",
-        "+30R"
+        "His-hayajon bosimida",
+        "Grafik shakllarida",
+        "Indikator formulalarida",
+        "Juftlik nomlarida"
       ],
       "answer": 0,
-      "explanation": "Net natija +30R − 20R = +10R.",
+      "explanation": "Real pul qarorga ta’sir qiladi.",
       "markets": [
-        "forex",
-        "stocks",
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-033",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Yirik yangilik paytida odatda nima yuz beradi?",
+      "options": [
+        "Spread kengayib, slippage ko‘payadi",
+        "Spread torayib, slippage ko‘payadi",
+        "Spread kengayib, narx qotadi",
+        "Spread va volatillik kamayadi"
+      ],
+      "answer": 0,
+      "explanation": "Likvidlik vaqtincha kamayadi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "FOREX-034",
+      "market": "forex",
+      "category": "Forex asoslari",
+      "level": "intermediate",
+      "question": "Overtrading nima?",
+      "options": [
+        "Rejasiz, haddan tashqari ko‘p savdo qilish",
+        "Bitta savdoga juda uzoq vaqt kutish",
+        "Faqat katta yangilikda savdo qilish",
+        "Har savdoga stop-loss qo‘yish"
+      ],
+      "answer": 0,
+      "explanation": "Xarajat va xatolar ko‘payadi.",
+      "markets": [
+        "forex"
+      ]
+    },
+    {
+      "id": "STOCKS-001",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Aksiya nima?",
+      "options": [
+        "Kompaniyadagi egalik ulushi",
+        "Kompaniyaga berilgan qarz ulushi",
+        "Kompaniya daromadiga kafolatli huquq",
+        "Kompaniya mahsulotiga oldindan to‘lov"
+      ],
+      "answer": 0,
+      "explanation": "Qarz qog‘ozi obligatsiyadir.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-002",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "IPO nima?",
+      "options": [
+        "Aksiyalarning ilk bor ommaga sotilishi",
+        "Aksiyalarning qayta sotib olinishi",
+        "Aksiyalarning bir nechtaga bo‘linishi",
+        "Birjada aksiyalar savdosining to‘xtatilishi"
+      ],
+      "answer": 0,
+      "explanation": "Initial Public Offering.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-003",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Dividend nima?",
+      "options": [
+        "Foydaning aksiyadorlarga beriladigan qismi",
+        "Aksiya narxining oshgan qismi",
+        "Obligatsiya bo‘yicha foiz to‘lovi",
+        "Brokerning savdodan oladigan haqi"
+      ],
+      "answer": 0,
+      "explanation": "Har kompaniya ham to‘lamaydi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-004",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Dividend olish uchun qachon aksiya olish kerak?",
+      "options": [
+        "Ex-dividend sanasidan oldin",
+        "Ex-dividend sanasi kuni",
+        "To‘lov sanasi kuni",
+        "To‘lov sanasidan bir kun oldin"
+      ],
+      "answer": 0,
+      "explanation": "Ex-date kuni olgan odam olmaydi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-005",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Market cap qanday hisoblanadi?",
+      "options": [
+        "Narx × muomaladagi aksiyalar soni",
+        "Narx × kunlik savdo hajmi",
+        "Yillik foyda × aksiyalar soni",
+        "Aktivlar − qarzlar"
+      ],
+      "answer": 0,
+      "explanation": "Bu bozor qiymati.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-006",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Qaysi kompaniya kattaroq: A: $10 × 1 mlrd dona, B: $500 × 10 mln dona?",
+      "options": [
+        "A, chunki market cap $10 mlrd",
+        "B, chunki aksiya narxi $500",
+        "B, chunki market cap $10 mlrd",
+        "A va B market cap bo‘yicha teng"
+      ],
+      "answer": 0,
+      "explanation": "A $10 mlrd, B $5 mlrd.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-007",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "P/E nimani ko‘rsatadi?",
+      "options": [
+        "Narxning bir aksiya foydasiga nisbatini",
+        "Narxning bir aksiya dividendiga nisbatini",
+        "Narxning balans qiymatiga nisbatini",
+        "Foydaning daromadga nisbatini"
+      ],
+      "answer": 0,
+      "explanation": "Price / Earnings.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-008",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Narx $60, EPS $3. P/E?",
+      "options": [
+        "20",
+        "18",
+        "63",
+        "0,05"
+      ],
+      "answer": 0,
+      "explanation": "60 ÷ 3.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-009",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "EPS nima?",
+      "options": [
+        "Bir aksiyaga to‘g‘ri keladigan foyda",
+        "Bir aksiyaga to‘g‘ri keladigan daromad tushumi",
+        "Bir aksiyaga to‘lanadigan dividend",
+        "Bir aksiyaning balans qiymati"
+      ],
+      "answer": 0,
+      "explanation": "Earnings per share.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-010",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "2:1 split, 10 ta $100 lik aksiya nimaga aylanadi?",
+      "options": [
+        "20 ta $50 lik",
+        "20 ta $100 lik",
+        "5 ta $200 lik",
+        "10 ta $50 lik"
+      ],
+      "answer": 0,
+      "explanation": "Umumiy qiymat o‘zgarmaydi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-011",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Buyback nima?",
+      "options": [
+        "Kompaniyaning o‘z aksiyalarini qayta olishi",
+        "Kompaniyaning yangi aksiya chiqarishi",
+        "Investorning qarzga aksiya olishi",
+        "Kompaniyaning boshqa firma aksiyasini olishi"
+      ],
+      "answer": 0,
+      "explanation": "Muomaladagi aksiyalar kamayadi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-012",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Yangi aksiyalar chiqarilsa, eski aksiyadorda odatda?",
+      "options": [
+        "Ulush foizi kamayadi",
+        "Aksiya soni kamayadi",
+        "Ulush foizi oshadi",
+        "Dividendi kafolatlanadi"
+      ],
+      "answer": 0,
+      "explanation": "Bu dilution.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-013",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "S&P 500 nima?",
+      "options": [
+        "AQShning 500 ta yirik kompaniyasi indeksi",
+        "Dunyoning 500 ta yirik kompaniyasi indeksi",
+        "Nasdaqdagi 500 ta texnologik kompaniya indeksi",
+        "AQShning 500 ta kichik kompaniyasi indeksi"
+      ],
+      "answer": 0,
+      "explanation": "Yirik kompaniyalar ko‘rsatkichi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-014",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Indeks ETF ning asosiy afzalligi?",
+      "options": [
+        "Bitta xaridda diversifikatsiya",
+        "Bitta xaridda kafolatli daromad",
+        "Bozor riskidan to‘liq himoya",
+        "Har doim indeksdan yuqori natija"
+      ],
+      "answer": 0,
+      "explanation": "Bozor riski baribir qoladi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-015",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Blue chip aksiya nima?",
+      "options": [
+        "Yirik va barqaror kompaniya aksiyasi",
+        "Tez o‘sayotgan kichik kompaniya aksiyasi",
+        "Arzon va spekulyativ aksiya",
+        "Yangi IPO qilingan aksiya"
+      ],
+      "answer": 0,
+      "explanation": "Riskdan xoli degani emas.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-016",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Penny stock ga xos xususiyat?",
+      "options": [
+        "Arzon, likvidligi past, riski yuqori",
+        "Arzon, likvidligi yuqori, riski past",
+        "Qimmat, likvidligi past, riski past",
+        "Arzon, dividendi kafolatlangan"
+      ],
+      "answer": 0,
+      "explanation": "Manipulyatsiyaga moyil.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-017",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Short selling nima?",
+      "options": [
+        "Qarzga olingan aksiyani sotib, keyin qaytarib olish",
+        "Sotib olingan aksiyani o‘sha kuni sotish",
+        "O‘z aksiyasini zarar bilan sotish",
+        "Aksiyani qisqa muddatga ushlab turish"
+      ],
+      "answer": 0,
+      "explanation": "Narx tushsa foyda beradi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-018",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "beginner",
+      "question": "Short pozitsiyaning nazariy zarari?",
+      "options": [
+        "Cheklanmagan",
+        "Kiritilgan summaga teng",
+        "Ikki baravar bilan cheklangan",
+        "Nolga yaqin"
+      ],
+      "answer": 0,
+      "explanation": "Narx cheksiz ko‘tarilishi mumkin.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-019",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Aksiya $50 da sotib olindi. Long pozitsiya uchun Stop-Loss $45 ga qo‘yildi. Bozor ochilganda narx $40 bo‘lsa, oddiy stop-market order odatda qayerda bajarilishi mumkin?",
+      "options": [
+        "Taxminan $40 atrofida yoki keyingi mavjud narxda",
+        "Aniq $45 da",
+        "Aniq $50 da",
+        "Albatta bajarilmaydi"
+      ],
+      "answer": 0,
+      "explanation": "Gap sabab narx $45 darajasidan pastda ochilsa, stop-market order $45 ni kafolatlamaydi; keyingi mavjud narxda, masalan $40 atrofida bajarilishi mumkin.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-020",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Stop-loss $45, aksiya $40 da ochildi. Oddiy stop qayerda bajariladi?",
+      "options": [
+        "Taxminan $40 atrofida",
+        "Aniq $45 da",
+        "O‘rtacha $42,50 da kafolatli",
+        "Bajarilmay bekor bo‘ladi"
+      ],
+      "answer": 0,
+      "explanation": "Stop market orderga aylanadi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-021",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Likvid aksiyaning belgisi?",
+      "options": [
+        "Hajm katta, spread tor",
+        "Hajm katta, spread keng",
+        "Hajm kichik, spread tor",
+        "Narx qimmat, hajm kichik"
+      ],
+      "answer": 0,
+      "explanation": "Oson sotib olib sotiladi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-022",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Kompaniya foydasi oshdi, lekin aksiya tushdi. Eng mantiqiy sabab?",
+      "options": [
+        "Natija kutilgandan past chiqqan",
+        "Foyda oshishi doim salbiy",
+        "Dividend soni ko‘paygan",
+        "Birja narxni qo‘lda belgilagan"
+      ],
+      "answer": 0,
+      "explanation": "Narx kutilmalarni aks ettiradi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-023",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Earnings report nima?",
+      "options": [
+        "Kompaniyaning davriy moliyaviy hisoboti",
+        "Brokerning mijoz bo‘yicha hisoboti",
+        "Birjaning kunlik savdo hisoboti",
+        "Markaziy bankning foiz hisoboti"
+      ],
+      "answer": 0,
+      "explanation": "AQShda odatda har chorakda.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-024",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Bear market uchun keng qo‘llanadigan mezon qaysi?",
+      "options": [
+        "Bozor indeksining yaqindagi cho‘qqisidan taxminan 20% yoki ko‘proq pasayishi",
+        "Har qanday bir kunlik 2% pasayish",
+        "Narxning 5% ko‘tarilishi",
+        "Bir haftada savdo hajmi kamayishi"
+      ],
+      "answer": 0,
+      "explanation": "20% pasayish keng qo‘llanadigan bozor ta’rifi, ammo barcha bozorlar va davrlar uchun qat’iy universal qonun emas.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-025",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Diversifikatsiya nima?",
+      "options": [
+        "Pulni turli aktivlarga taqsimlash",
+        "Bitta sektordagi o‘xshash aksiyalarni olish",
+        "Bir aksiyani turli vaqtda sotish",
+        "Pulni turli brokerlarda bir aksiyaga qo‘yish"
+      ],
+      "answer": 0,
+      "explanation": "Riskni kamaytiradi, yo‘qotmaydi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-026",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "DCA nima?",
+      "options": [
+        "Belgilangan summani muntazam kiritish",
+        "Narx tushganda hamma pulni kiritish",
+        "Zarardagi pozitsiyani har safar ikkilantirish",
+        "Belgilangan sonda bir martalik xarid"
+      ],
+      "answer": 0,
+      "explanation": "Dollar-cost averaging.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-027",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "RSI 30 dan past bo‘lsa?",
+      "options": [
+        "Oversold, lekin tushish davom etishi mumkin",
+        "Oversold, narx albatta qaytadi",
+        "Overbought, tushish kutiladi",
+        "Hajm 30% kamaygan"
+      ],
+      "answer": 0,
+      "explanation": "Signalni alohida ishlatmang.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-028",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "200 kunlik moving average odatda nimaga ishlatiladi?",
+      "options": [
+        "Uzoq muddatli trendni baholashga",
+        "Kompaniya qiymatini hisoblashga",
+        "Kunlik spredni o‘lchashga",
+        "Dividendni bashorat qilishga"
+      ],
+      "answer": 0,
+      "explanation": "U kechikuvchi indikator.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-029",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Resistance yorilgandan keyin ko‘pincha nimaga aylanishi mumkin?",
+      "options": [
+        "Support ga",
+        "Yangi gap ga",
+        "Divergensiyaga",
+        "Kuchliroq resistance ga"
+      ],
+      "answer": 0,
+      "explanation": "Kafolat emas.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-030",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Bozor narxida tez sotib olish orderi?",
+      "options": [
+        "Market order",
+        "Limit order",
+        "Stop order",
+        "Stop-limit order"
+      ],
+      "answer": 0,
+      "explanation": "Narx biroz farq qilishi mumkin.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-031",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "100 ta $20 va 100 ta $10 dan olindi. O‘rtacha narx?",
+      "options": [
+        "$15",
+        "$12,50",
+        "$20",
+        "$30"
+      ],
+      "answer": 0,
+      "explanation": "3000 ÷ 200.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-032",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Aksiya 20% tushib, keyin 20% o‘sdi. Natija?",
+      "options": [
+        "−4%",
+        "0%",
+        "+4%",
+        "−2%"
+      ],
+      "answer": 0,
+      "explanation": "0,8 × 1,2 = 0,96.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "STOCKS-033",
+      "market": "stocks",
+      "category": "Aksiyalar asoslari",
+      "level": "intermediate",
+      "question": "Zarardagi aksiyani rejasiz qayta-qayta olishning xavfi?",
+      "options": [
+        "Bitta aktivdagi risk kattalashib ketadi",
+        "O‘rtacha xarid narxi ko‘tarilib ketadi",
+        "Aksiyalar soni kamayib ketadi",
+        "Dividend huquqi butunlay yo‘qoladi"
+      ],
+      "answer": 0,
+      "explanation": "O‘rtacha narx tushadi, lekin risk oshadi.",
+      "markets": [
+        "stocks"
+      ]
+    },
+    {
+      "id": "CRYPTO-001",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Bitcoin nima?",
+      "options": [
+        "Markazlashmagan raqamli valyuta",
+        "Markaziy bankning raqamli valyutasi",
+        "Bitta kompaniyaning ichki tokeni",
+        "Dollarga bog‘langan raqamli pul"
+      ],
+      "answer": 0,
+      "explanation": "Uni yagona tashkilot boshqarmaydi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-002",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Bitcoinning maksimal soni?",
+      "options": [
+        "21 million",
+        "18 million",
+        "100 million",
+        "Cheklanmagan"
+      ],
+      "answer": 0,
+      "explanation": "Protokolda belgilangan.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-003",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Eng kichik Bitcoin birligi?",
+      "options": [
+        "Satoshi",
+        "Gwei",
+        "Wei",
+        "Tick"
+      ],
+      "answer": 0,
+      "explanation": "1 BTC = 100 mln satoshi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-004",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Halving nima?",
+      "options": [
+        "Mayner blok mukofotining yarmiga kamayishi",
+        "Bitcoin narxining yarmiga tushishi",
+        "Muomaladagi tangalarning yarmiga kamayishi",
+        "Tarmoq komissiyasining yarmiga kamayishi"
+      ],
+      "answer": 0,
+      "explanation": "Taxminan har 4 yilda.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-005",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Blockchain nima?",
+      "options": [
+        "Bloklarga ulangan taqsimlangan reyestr",
+        "Bitta serverdagi yopiq ma’lumotlar bazasi",
+        "Faqat birjalar yuritadigan reyestr",
+        "Parollar saqlanadigan bulutli xotira"
+      ],
+      "answer": 0,
+      "explanation": "Nusxalari ko‘p kompyuterda.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-006",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Seed phrase nima?",
+      "options": [
+        "Hamyonni tiklaydigan maxfiy so‘zlar",
+        "Birja akkaunti uchun bir martalik kod",
+        "Pul qabul qilish uchun ochiq manzil",
+        "Tranzaksiya raqamini ko‘rsatuvchi so‘zlar"
+      ],
+      "answer": 0,
+      "explanation": "Uni hech kimga bermang.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-007",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Kripto qabul qilish uchun kimga nima berish mumkin?",
+      "options": [
+        "Ochiq hamyon manzili",
+        "Private key",
+        "Seed phrase",
+        "Ikki bosqichli tasdiqlash kodi"
+      ],
+      "answer": 0,
+      "explanation": "Manzil ochiq ma’lumot.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-008",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "CEX va DEX o‘rtasidagi asosiy farq qaysi?",
+      "options": [
+        "CEX markazlashgan operator orqali, DEX esa odatda blockchain’dagi protokollar orqali savdo tashkil qiladi",
+        "CEX doim smart-kontraktda, DEX esa faqat bitta kompaniya serverida ishlaydi",
+        "CEX faqat Bitcoin, DEX faqat stablecoin sotadi",
+        "CEX bepul, DEX doim pullik"
+      ],
+      "answer": 0,
+      "explanation": "CEX savdoni markazlashgan operator yuritadi; DEX odatda smart-kontraktlar va blockchain protokollari orqali ishlaydi. Saqlash va boshqaruv modeli platformaga qarab farq qiladi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-009",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "CEX va DEX farqi?",
+      "options": [
+        "CEX ni kompaniya boshqaradi, DEX smart-kontraktda ishlaydi",
+        "CEX smart-kontraktda, DEX ni kompaniya boshqaradi",
+        "CEX faqat Bitcoin, DEX faqat tokenlar sotadi",
+        "CEX bepul, DEX doim pullik"
+      ],
+      "answer": 0,
+      "explanation": "DEX da kalit odatda o‘zingizda.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-010",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Stablecoin nima?",
+      "options": [
+        "Narxi biror aktivga bog‘lashga mo‘ljallangan token",
+        "Narxi hech qachon o‘zgarmasligi kafolatlangan token",
+        "Faqat davlat chiqaradigan token",
+        "Soni cheklangan token"
+      ],
+      "answer": 0,
+      "explanation": "Bog‘lanish buzilishi mumkin.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-011",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Altcoin nima?",
+      "options": [
+        "Bitcoindan boshqa kriptovalyutalar",
+        "Faqat arzon kriptovalyutalar",
+        "Faqat stablecoinlar",
+        "Bitcoinning kichik birliklari"
+      ],
+      "answer": 0,
+      "explanation": "Alternative coin.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-012",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Ethereum nimasi bilan ajralib turadi?",
+      "options": [
+        "Smart-kontraktlar platformasi ekani",
+        "Soni 21 million bilan cheklangani",
+        "Dollarga bog‘langani",
+        "Markaziy kompaniya boshqarishi"
+      ],
+      "answer": 0,
+      "explanation": "Uning tangasi ETH.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-013",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Smart-kontrakt nima?",
+      "options": [
+        "Blockchainda shart bo‘yicha ishlaydigan dastur",
+        "Birja bilan tuziladigan qog‘oz shartnoma",
+        "Hamyon paroli",
+        "Mayning qurilmasi"
+      ],
+      "answer": 0,
+      "explanation": "Kodda xato bo‘lishi mumkin.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-014",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Gas fee nima uchun to‘lanadi?",
+      "options": [
+        "Tarmoqda amalni bajarish uchun",
+        "Hamyonda tanga saqlash uchun",
+        "Narx oshganidan soliq uchun",
+        "Seed phrase yaratish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Tarmoq band bo‘lsa oshadi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-015",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Proof of Stake da tarmoqni kim tasdiqlaydi?",
+      "options": [
+        "Tanga qulflagan validatorlar",
+        "Hisoblash kuchi ishlatgan maynerlar",
+        "Markazlashgan birjalar",
+        "Token yaratgan kompaniyaning o‘zi"
+      ],
+      "answer": 0,
+      "explanation": "Ethereum PoS ishlatadi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-016",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Proof of Work nimaga tayanadi?",
+      "options": [
+        "Hisoblash quvvatiga",
+        "Qulflangan tangalar miqdoriga",
+        "Foydalanuvchilar ovoziga",
+        "Birja hajmiga"
+      ],
+      "answer": 0,
+      "explanation": "Bitcoin shunday ishlaydi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-017",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "USDT ni noto‘g‘ri tarmoqqa yuborsangiz?",
+      "options": [
+        "Mablag‘ yo‘qolishi mumkin",
+        "Doim avtomatik qaytadi",
+        "Tarmoq o‘zi to‘g‘rilaydi",
+        "Faqat komissiya ikki baravar olinadi"
+      ],
+      "answer": 0,
+      "explanation": "Tarmoqni doim tekshiring.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-018",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "beginner",
+      "question": "Market cap qanday hisoblanadi?",
+      "options": [
+        "Narx × muomaladagi tokenlar",
+        "Narx × maksimal tokenlar",
+        "Narx × kunlik hajm",
+        "Narx × hamyonlar soni"
+      ],
+      "answer": 0,
+      "explanation": "Maksimal son bilan hisoblansa FDV.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-019",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "FDV nima?",
+      "options": [
+        "Barcha tokenlar chiqqandagi taxminiy qiymat",
+        "Muomaladagi tokenlarning qiymati",
+        "Kunlik savdoning umumiy qiymati",
+        "Loyiha kassasidagi pul"
+      ],
+      "answer": 0,
+      "explanation": "Fully diluted valuation.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-020",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Token unlock odatda qanday xavf tug‘diradi?",
+      "options": [
+        "Taklif ko‘payib, sotuv bosimi oshishi",
+        "Taklif kamayib, likvidlik yo‘qolishi",
+        "Tokenlar hamyondan o‘chishi",
+        "Tarmoq to‘xtab qolishi"
+      ],
+      "answer": 0,
+      "explanation": "Narx tushishi shart emas.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-021",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Token burn nima?",
+      "options": [
+        "Tokenlarni muomaladan butunlay chiqarish",
+        "Tokenlarni vaqtincha qulflash",
+        "Tokenlarni bepul tarqatish",
+        "Tokenlarni boshqa tarmoqqa ko‘chirish"
+      ],
+      "answer": 0,
+      "explanation": "Taklif kamayadi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-022",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Rug pull nima?",
+      "options": [
+        "Yaratuvchilar pulni olib, loyihani tashlab ketishi",
+        "Bozorning birdan umumiy tushishi",
+        "Birjaning texnik ishlar uchun yopilishi",
+        "Treyderning stop-lossi ishlashi"
+      ],
+      "answer": 0,
+      "explanation": "Yangi tokenlarda ehtiyot bo‘ling.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-023",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Pump and dump nima?",
+      "options": [
+        "Sun’iy ko‘tarib, keyin ommaga sotish",
+        "Yangilikdan keyin tabiiy o‘sish",
+        "Muntazam kichik xaridlar qilish",
+        "Tokenni qulflab daromad olish"
+      ],
+      "answer": 0,
+      "explanation": "Kech kirganlar zarar ko‘radi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-024",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Phishing nima?",
+      "options": [
+        "Soxta sayt yoki xabar bilan ma’lumot o‘g‘irlash",
+        "Narxni sun’iy ko‘tarish",
+        "Tarmoqni hisoblash bilan band qilish",
+        "Birjalar orasida narx farqidan foyda"
+      ],
+      "answer": 0,
+      "explanation": "Havolani tekshiring.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-025",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Staking ning asosiy riski?",
+      "options": [
+        "Narx tushishi va qulflanish muddati",
+        "Faqat foizning oshib ketishi",
+        "Riski yo‘q, daromad kafolatlangan",
+        "Faqat internet tezligi"
+      ],
+      "answer": 0,
+      "explanation": "Mukofot narx zararini qoplamasligi mumkin.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-026",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "10x leverage bilan ochilgan long pozitsiyada likvidatsiya qachon yuz berishi mumkin?",
+      "options": [
+        "Narx qarshi tomonga yetarlicha yurganda; aniq daraja maintenance margin, komissiya va birja qoidalariga bog‘liq",
+        "Narx aniq 10% tushganda",
+        "Narx 1% tushganda har doim",
+        "Likvidatsiya bo‘lmaydi"
+      ],
+      "answer": 0,
+      "explanation": "10x leverage taxminiy boshlang‘ich marjani bildiradi, ammo likvidatsiya darajasi aynan 10% emas. Maintenance margin, komissiya, funding va platforma qoidalari hisobga olinadi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-027",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Funding rate musbat bo‘lsa, odatda?",
+      "options": [
+        "Long lar short larga to‘laydi",
+        "Short lar long larga to‘laydi",
+        "Ikkalasi birjaga to‘laydi",
+        "Birja long larga to‘laydi"
+      ],
+      "answer": 0,
+      "explanation": "Long talabi ustunligini bildiradi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-028",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Isolated margin nimani anglatadi?",
+      "options": [
+        "Pozitsiya uchun alohida marja ajratiladi; qo‘shimcha marja qo‘shilmasa, shu ajratilgan mablag‘ asosiy xavf chegarasi bo‘ladi",
+        "Butun hisob balansi har bir pozitsiyaga avtomatik qo‘shiladi",
+        "Pozitsiya likvidatsiyadan to‘liq himoyalanadi",
+        "Leverage avtomatik o‘chadi"
+      ],
+      "answer": 0,
+      "explanation": "Isolated margin’da pozitsiyaga alohida marja ajratiladi. Treyder qo‘shimcha marja qo‘shishi mumkin; shuning uchun yo‘qotish chegarasi platforma sozlamalari va qo‘shimcha mablag‘ kiritishga ham bog‘liq.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-029",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Isolated margin nima?",
+      "options": [
+        "Risk shu pozitsiyaga ajratilgan marja bilan cheklanadi",
+        "Butun hisob barcha pozitsiyaga marja bo‘ladi",
+        "Pozitsiya likvidatsiyadan himoyalanadi",
+        "Leverage avtomatik o‘chiriladi"
+      ],
+      "answer": 0,
+      "explanation": "Cross da umumiy balans ishlatiladi.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-030",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "FOMO nima?",
+      "options": [
+        "Imkoniyatni boy berishdan qo‘rqib kirish",
+        "Zararni qaytarish uchun hajm oshirish",
+        "Foydani juda erta olish qo‘rquvi",
+        "Ommaga qarshi savdo qilish"
+      ],
+      "answer": 0,
+      "explanation": "Fear of missing out.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-031",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Kimdir “kuniga kafolatli 5%” va’da qilsa?",
+      "options": [
+        "Firibgarlik ehtimoli yuqori deb qarash",
+        "Kichik summa bilan darhol qo‘shilish",
+        "Leverage past bo‘lsa ishonish",
+        "Obunachisi ko‘p bo‘lsa ishonish"
+      ],
+      "answer": 0,
+      "explanation": "Kafolatli yuqori daromad yo‘q.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-032",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Airdrop nima?",
+      "options": [
+        "Tokenlarni foydalanuvchilarga bepul tarqatish",
+        "Tokenlarni muomaladan chiqarish",
+        "Tokenlarni daromad uchun qulflash",
+        "Tokenlarni arzon narxda oldindan sotish"
+      ],
+      "answer": 0,
+      "explanation": "Soxta airdroplardan ehtiyot bo‘ling.",
+      "markets": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "CRYPTO-033",
+      "market": "crypto",
+      "category": "Kripto asoslari",
+      "level": "intermediate",
+      "question": "Whale deb kimga aytiladi?",
+      "options": [
+        "Juda katta miqdorda kripto egasiga",
+        "Juda ko‘p marta savdo qiladiganga",
+        "Faqat mayning qurilmasi egasiga",
+        "Birjaning texnik xodimiga"
+      ],
+      "answer": 0,
+      "explanation": "Katta savdolari narxga ta’sir qilishi mumkin.",
+      "markets": [
         "crypto"
       ]
     }
   ],
-  "market_directions": [
-    {
-      "id": "forex",
-      "name": "Forex"
-    },
-    {
-      "id": "stocks",
-      "name": "Stock Market"
-    },
-    {
-      "id": "crypto",
-      "name": "Crypto"
-    },
-    {
-      "id": "mixed",
-      "name": "Mixed Test"
-    }
-  ],
-  "levels": [
-    "Beginner",
-    "Intermediate",
-    "Advanced"
-  ]
+  "version": "quality_v10",
+  "total_questions": 100
 }
