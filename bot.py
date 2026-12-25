@@ -558,9 +558,9 @@ async def my_results(callback: CallbackQuery):
 
         for i, row in enumerate(results, 1):
             score = row["score"]
-correct = row["correct"]
-total = row["total"]
-date = row["created_at"]
+            correct = row["correct"]
+            total = row["total"]
+            date = row["created_at"]
             text += (
                 f"{i}. {score}/100 ball\n"
                 f"   To'g'ri javob: {correct}/{total}\n"
