@@ -89,10 +89,8 @@ class handler(BaseHTTPRequestHandler):
                 f"{supabase_url}/rest/v1/test_results",
                 data=json.dumps(row).encode("utf-8"),
                 headers={
-    "apikey": service_key,
-    "Content-Type": "application/json",
-    "Prefer": "return=minimal",
-},
+                   "apikey": service_key,
+                   "Content-Type": "application/json",
                 },
                 method="POST",
             )
