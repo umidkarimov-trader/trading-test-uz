@@ -557,8 +557,10 @@ async def my_results(callback: CallbackQuery):
         text = "📊 SIZNING OXIRGI NATIJALARINGIZ\n\n"
 
         for i, row in enumerate(results, 1):
-            score, correct, total, date = row
-
+            score = row["score"]
+correct = row["correct"]
+total = row["total"]
+date = row["created_at"]
             text += (
                 f"{i}. {score}/100 ball\n"
                 f"   To'g'ri javob: {correct}/{total}\n"
