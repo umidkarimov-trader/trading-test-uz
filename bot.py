@@ -661,7 +661,7 @@ async def menu_handler(message: Message, state: FSMContext):
 
 async def main():
 
-    init_database()
+ 
 
     print("TRADING TEST UZ BOT ISHGA TUSHDI!")
     print(f"Jami savollar: {len(QUESTIONS)}")
