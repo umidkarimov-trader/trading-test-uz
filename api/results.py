@@ -3,6 +3,9 @@ import hmac
 import json
 import os
 import time
+import logging
+
+logging.basicConfig(level=logging.INFO)
 from http.server import BaseHTTPRequestHandler
 from urllib.parse import parse_qsl
 from urllib.request import Request, urlopen
@@ -97,11 +100,17 @@ class handler(BaseHTTPRequestHandler):
                 if response.status not in (200, 201, 204):
                     return self.send_json(502, {"error": "Database rejected result"})
             self.send_json(200, {"ok": True, "saved": True})
-        except HTTPError as exc:
-            self.send_json(502, {"error": f"Database HTTP error: {exc.code}"})
-        except (URLError, TimeoutError):
+               except HTTPError as exc:
+            error_body = exc.read().decode("utf-8", errors="replace")
+            logging.exception("Supabase HTTP error: %s | %s", exc.code, error_body)
+            self.send_json(502, {"error": "Database HTTP error"})
+
+        except (URLError, TimeoutError) as exc:
+            logging.exception("Database connection error: %s", exc)
             self.send_json(502, {"error": "Database connection failed"})
-        except Exception:
+
+        except Exception as exc:
+            logging.exception("Unexpected server error: %s", exc)
             self.send_json(500, {"error": "Unexpected server error"})
 
     def log_message(self, fmt, *args):
