@@ -4,8 +4,9 @@ import json
 import logging
 import os
 import random
-import sqlite3
 
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
 from datetime import datetime
 from dotenv import load_dotenv
 
@@ -32,16 +33,30 @@ load_dotenv()
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHANNEL_ID = os.getenv("CHANNEL_ID")
 
+SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
+SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
+
 if not BOT_TOKEN or not CHANNEL_ID:
     raise ValueError("BOT_TOKEN yoki CHANNEL_ID topilmadi!")
+
+if not SUPABASE_URL or not SUPABASE_SERVICE_ROLE_KEY:
+    raise ValueError("Supabase sozlamalari topilmadi!")
+
+SUPABASE_TABLE_URL = f"{SUPABASE_URL}/rest/v1/test_results"
+
+SUPABASE_HEADERS = {
+    "apikey": SUPABASE_SERVICE_ROLE_KEY,
+    "Authorization": f"Bearer {SUPABASE_SERVICE_ROLE_KEY}",
+    "Content-Type": "application/json",
+    "Prefer": "return=minimal"
+}
 
 CHANNEL_URL = "https://t.me/umidkarimov_trader"
 
 QUESTIONS_FILE = "questions.json"
-DB_FILE = "trading_test.db"
+
 
 logging.basicConfig(level=logging.INFO)
-
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 
@@ -92,61 +107,75 @@ for market in MARKETS:
 # 4. SQLITE BAZASI
 # =========================
 
-def init_database():
-    with sqlite3.connect(DB_FILE) as conn:
-        conn.execute("""
-            CREATE TABLE IF NOT EXISTS results (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                user_id INTEGER NOT NULL,
-                username TEXT,
-                score INTEGER NOT NULL,
-                correct INTEGER NOT NULL,
-                total INTEGER NOT NULL,
-                created_at TEXT NOT NULL
-            )
-        """)
-        conn.commit()
+# =========================
+# 4. SUPABASE BAZASI
+# =========================
+
+def supabase_request(path, method="GET", payload=None):
+    url = f"{SUPABASE_URL}/rest/v1/{path}"
+
+    headers = {
+        "apikey": SUPABASE_SERVICE_ROLE_KEY,
+        "Authorization": f"Bearer {SUPABASE_SERVICE_ROLE_KEY}",
+        "Content-Type": "application/json",
+        "Prefer": "return=representation"
+    }
+
+    data = json.dumps(payload).encode("utf-8") if payload is not None else None
+
+    req = Request(url, data=data, headers=headers, method=method)
+
+    with urlopen(req, timeout=15) as response:
+        result = response.read().decode("utf-8")
+        return json.loads(result) if result else []
 
 
 def save_result(user_id, username, score, correct, total):
-    with sqlite3.connect(DB_FILE) as conn:
-        conn.execute("""
-            INSERT INTO results
-            (user_id, username, score, correct, total, created_at)
-            VALUES (?, ?, ?, ?, ?, ?)
-        """, (
-            user_id,
-            username,
-            score,
-            correct,
-            total,
-            datetime.now().isoformat(timespec="seconds")
-        ))
-        conn.commit()
+    row = {
+        "telegram_user_id": user_id,
+        "username": username,
+        "score": score,
+        "correct": correct,
+        "total": total,
+        "market": "FOREX",
+        "level": "Mixed"
+    }
+
+    supabase_request("test_results", "POST", row)
 
 
 def get_user_results(user_id):
-    with sqlite3.connect(DB_FILE) as conn:
-        return conn.execute("""
-            SELECT score, correct, total, created_at
-            FROM results
-            WHERE user_id = ?
-            ORDER BY id DESC
-            LIMIT 10
-        """, (user_id,)).fetchall()
+    path = (
+        "test_results?select=score,correct,total,created_at"
+        f"&telegram_user_id=eq.{user_id}"
+        "&order=created_at.desc&limit=10"
+    )
+    return supabase_request(path)
 
 
 def get_rating():
-    with sqlite3.connect(DB_FILE) as conn:
-        return conn.execute("""
-            SELECT user_id, username,
-                   MAX(score) AS best_score,
-                   COUNT(*) AS attempts
-            FROM results
-            GROUP BY user_id
-            ORDER BY best_score DESC, attempts DESC
-            LIMIT 10
-        """).fetchall()
+    rows = supabase_request(
+        "test_results?select=telegram_user_id,username,score"
+        "&order=score.desc&limit=100"
+    )
+
+    ranking = {}
+
+    for row in rows:
+        uid = row["telegram_user_id"]
+
+        if uid not in ranking:
+            ranking[uid] = (
+                uid,
+                row.get("username"),
+                row["score"],
+                1
+            )
+        else:
+            old = ranking[uid]
+            ranking[uid] = (old[0], old[1], max(old[2], row["score"]), old[3] + 1)
+
+    return sorted(ranking.values(), key=lambda x: x[2], reverse=True)[:10]
 
 
 # =========================
