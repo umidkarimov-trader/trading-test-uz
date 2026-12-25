@@ -598,11 +598,7 @@ async def rating(callback: CallbackQuery):
         text = "🏆 TRADING TEST UZ REYTINGI\n\n"
 
         for i, row in enumerate(ratings, 1):
-            user_id = row["telegram_user_id"]
-username = row["username"]
-score = row["score"]
-attempts = row["attempts"]
-
+            user_id, username, score, attempts = row
             name = f"@{username}" if username else f"User {user_id}"
 
             text += (
