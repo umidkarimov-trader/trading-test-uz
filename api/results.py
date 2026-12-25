@@ -96,11 +96,14 @@ class handler(BaseHTTPRequestHandler):
                 },
                 method="POST",
             )
+            
             with urlopen(req, timeout=12) as response:
                 if response.status not in (200, 201, 204):
                     return self.send_json(502, {"error": "Database rejected result"})
+
             self.send_json(200, {"ok": True, "saved": True})
-               except HTTPError as exc:
+
+        except HTTPError as exc:
             error_body = exc.read().decode("utf-8", errors="replace")
             logging.exception("Supabase HTTP error: %s | %s", exc.code, error_body)
             self.send_json(502, {"error": "Database HTTP error"})
@@ -112,6 +115,7 @@ class handler(BaseHTTPRequestHandler):
         except Exception as exc:
             logging.exception("Unexpected server error: %s", exc)
             self.send_json(500, {"error": "Unexpected server error"})
+
 
     def log_message(self, fmt, *args):
         return
